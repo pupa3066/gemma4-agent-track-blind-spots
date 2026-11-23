@@ -11,8 +11,8 @@ writeup; "amendment" refers to research/PREREG_20day_agent_plan.md unless noted.
 | cck-results-public | Rebuild every table and figure of the writeup | Reproducibility for judges | All tables and figures rebuild byte for byte from tag v1.0-paper |
 | cck-async-check | Async functions missing from the competition code graph | Writeup 3.1 | 914 of 914 fastapi and 100 of 100 httpx async functions absent; sync 94 to 100 percent present |
 | cck-task-audit | Which published tasks need async code (all 129) | Follow-up to 3.1 | 21 of 129 gold fixes edit an async function; in 17 the edited symbol is not indexed |
-| cck-confound-lines8 | Coverage sweep, 8-line chunks, set 1 | Writeup 3.2, 3.3 | BM25 beats dense by 0.40 at 1,000 chunks; equivalent within 0.10 at full coverage |
-| cck-confound-lines8-newrepos | Coverage sweep, 8-line chunks, set 2 | Replication on three new repositories | Same pattern: gap 0.28 at 1,000 chunks; equivalent at full coverage |
+| cck-confound-lines8 | Coverage sweep, 8-line chunks, set 1 | Writeup 3.2, 3.3 | m1, N = 240: BM25 0.854 vs dense 0.454 at 1,000 chunks (gap 0.40); 0.854 vs 0.892 at full coverage, no difference detected (McNemar p = 0.19) |
+| cck-confound-lines8-newrepos | Coverage sweep, 8-line chunks, set 2 | Replication on three new repositories | m1, N = 240: BM25 0.858 vs dense 0.575 at 1,000 chunks (gap 0.28); 0.858 vs 0.892 at full coverage, no difference detected (McNemar p = 0.20) |
 | cck-gold-orig | Was the answer indexed? Set 1 | Mechanism behind 3.2 | Dense finds indexed answers 0.89 to 0.92 at every budget |
 | cck-gold-newrepos | Was the answer indexed? Set 2 | Replication of the mechanism | 0.88 to 0.90 at every budget |
 | cck-sweep-bgebase | Second embedder (bge-base) at full coverage | Writeup 3.4 robustness | Same result with a larger embedder |

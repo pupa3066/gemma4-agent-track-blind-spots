@@ -9,8 +9,8 @@ everything. The comparison was unfair, and nothing in the numbers showed it.
 
 ## What
 
-This repository measures that kind of blind spot. When both retrievers see the whole repository, they are equivalent;
-when one sees part of it, it loses exactly on the questions whose answers it never indexed. A second blind spot is
+This repository measures that kind of blind spot. When both retrievers see the whole repository, no difference is
+detected in either question set (and pooled, dense is slightly ahead on one metric); when one sees part of it, it loses exactly on the questions whose answers it never indexed. A second blind spot is
 chunk length: an embedding model ignores text past its input window. The same check, applied to the competition's
 own code index, found that it contains none of the async functions in fastapi, the repository behind half the
 published tasks.
