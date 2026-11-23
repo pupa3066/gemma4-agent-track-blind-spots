@@ -161,9 +161,17 @@ Coverage, paired (8-line chunks). BM25 minus dense, m1, with exact McNemar on di
 | flask/httpx/rich | 1000 | 43% / 45% / 15% | 0.283 [0.217, 0.354] | < 1e-6 |
 | flask/httpx/rich | full | 100% | -0.033 [-0.079, 0.008] | 0.20 |
 
-Equivalence at full coverage (paired TOST, 90% interval inside the margin): equivalent at margin 0.10 on
-m1, m2 and m3 for both repository sets and pooled (N=480); smallest margins 0.023 to 0.079. Pooled m1 shows
-a small dense advantage, -0.035 [-0.069, -0.002] at 95%.
+Equivalence at full coverage (paired TOST, 90% interval inside the margin): the paired 90% interval lies inside
+0.10 on m1, m2 and m3 for both repository sets and pooled (N=480); smallest margins 0.029 to 0.079 per set and
+0.023 to 0.063 pooled. The 0.10 margin was chosen on 2026-11-12, after these result files existed; no equivalence
+margin was registered, so this is post hoc. Pooled m1 shows a small dense advantage: BM25 0.856 vs dense 0.892,
+-0.035 [-0.069, -0.002] at 95% (10,000 paired resamples), exact McNemar p = 0.050 (25 vs 42 discordant).
+
+Correction (2026-11-23): earlier versions of this log, the README, the ledger and the results notebook called the
+two retrievers equivalent within 0.10 at full coverage. That margin is post hoc; the supported statement is no
+difference detected per set, with the pooled m1 difference above. At the 1,000-chunk budget the BM25 lead with 8-line
+chunks is 0.28 to 0.40 on m1, 0.49 to 0.53 on m2 and 0.20 to 0.24 on m3; over all chunk lengths tested at that budget
+it is 0.20 to 0.40, 0.30 to 0.53 and 0.13 to 0.24.
 
 Embedder and threshold at full coverage (interval overlap only; committed runner stores no per-question
 hits): bge-base-en-v1.5 m1 BM25 0.854 vs dense 0.888, m2 0.829 vs 0.825, m3 0.950 vs 0.954, all intervals

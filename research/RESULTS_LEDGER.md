@@ -31,7 +31,7 @@ no losses to reach p < 0.05, and the largest net difference any arm showed was 3
 | Result | Status | Outcome |
 |---|---|---|
 | Async functions missing from the competition code index | Measured audit | 0 of 914 fastapi and 0 of 100 httpx async functions indexed; confirmed by the organizers, who report that scored private tasks touch no async code |
-| Coverage decides lexical versus dense | Controlled experiment, two sets | Gap 0.20 to 0.53 at a 1,000-chunk budget; equivalent within 0.10 at full coverage (N = 480) |
+| Coverage decides lexical versus dense | Controlled experiment, two sets | 8-line chunks, two sets of 240: BM25 leads dense at a 1,000-chunk budget by 0.28 to 0.40 on m1, 0.49 to 0.53 on m2, 0.20 to 0.24 on m3 (McNemar p < 1e-6 each); at full coverage no difference detected per set, pooled (N = 480) dense leads on m1, 0.892 vs 0.856 (95 percent interval of the difference 0.002 to 0.069); the 0.10 equivalence margin used earlier was chosen after the results |
 | Coverage explains the gap | Per-question decomposition | Dense finds indexed answers 0.88 to 0.92 at every budget |
 | Chunk length past the embedder window | Controlled experiment plus probe | Best-segment scoring fixes 56, breaks 2 (p = 1.2e-14) |
 | Same pattern on the toolkit repository | Replication, small N | Same direction, N = 34 |
