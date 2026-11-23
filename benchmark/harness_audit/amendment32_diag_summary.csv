@@ -1,0 +1,217 @@
+agent,task,resolved,patch_chars,tool_calls,exit_code,seconds,error,harness_error
+arm_N_noskill,fastapi_11194,False,956,27,1,488.5,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,fastapi_13537,True,823,15,0,260.8,,
+arm_N_noskill,fastapi_13920,False,5099,19,1,489.9,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,fastapi_14258,False,512,26,1,224.9,,
+arm_N_noskill,fastapi_14301,True,613,25,0,490.4,,
+arm_N_noskill,fastapi_14306,False,3108,28,1,490.1,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,fastapi_14372,False,0,28,1,269.9,,
+arm_N_noskill,fastapi_14419,True,2065,28,0,395.1,,
+arm_N_noskill,fastapi_14448,False,3474,28,2,467.7,,
+arm_N_noskill,fastapi_14458,True,6250,13,0,284.4,,
+arm_N_noskill,fastapi_14463,True,744,15,0,144.7,,
+arm_N_noskill,fastapi_14479,False,521,12,1,129.2,,
+arm_N_noskill,fastapi_14487,False,2540,28,1,443.5,,
+arm_N_noskill,fastapi_14492,True,388,7,0,57.3,,
+arm_N_noskill,fastapi_14616,False,1672,28,1,413.4,,
+arm_N_noskill,fastapi_14786,True,403,8,0,72.8,,
+arm_N_noskill,fastapi_14794,True,790,12,0,150.9,,
+arm_N_noskill,fastapi_14873,False,743,28,1,445.7,,
+arm_N_noskill,fastapi_14986,False,1695,22,1,361.3,,
+arm_N_noskill,fastapi_15280,False,0,28,1,398.4,,
+arm_N_noskill,fastapi_15588,False,1395,14,1,194.1,,
+arm_N_noskill,fastapi_15589,False,2648,28,1,492.1,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,fastapi_15661,False,2248,16,2,371.4,,
+arm_N_noskill,fastapi_15800,False,1178,28,1,490.5,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,fastapi_5077,False,4814,28,1,473.2,,
+arm_N_noskill,fastapi_5624,True,746,25,0,455.7,,
+arm_N_noskill,fastapi_9425,True,543,23,0,235.6,,
+arm_N_noskill,fastapi_9555,True,1687,18,0,228.5,,
+arm_N_noskill,fastapi_9753,True,2358,28,0,393.1,,
+arm_N_noskill,rich_2725,True,608,15,0,218.1,,
+arm_N_noskill,rich_2943,True,1067,28,0,246.0,,
+arm_N_noskill,rich_3006,True,557,15,0,135.5,,
+arm_N_noskill,rich_3043,True,448,23,0,486.2,,
+arm_N_noskill,rich_3052,False,3366,12,1,246.3,,
+arm_N_noskill,rich_3061,False,0,28,-1,483.6,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,rich_3063,True,341,17,0,422.6,,
+arm_N_noskill,rich_3067,True,1645,17,0,187.2,,
+arm_N_noskill,rich_3105,False,0,21,-1,483.6,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,rich_3180,False,1045,15,1,485.1,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,rich_3278,False,317,6,1,295.8,,
+arm_N_noskill,rich_3454,True,654,12,0,236.6,,
+arm_N_noskill,rich_3468,False,1156,28,1,318.2,,
+arm_N_noskill,rich_3470,False,597,28,1,601.1,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,rich_3471,False,1243,16,1,486.9,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,rich_3472,False,0,28,1,455.1,,
+arm_N_noskill,rich_3480,False,2337,24,124,785.7,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,rich_3506,False,1353,12,1,486.5,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,rich_3518,True,528,22,0,153.8,,
+arm_N_noskill,rich_3521,False,2947,19,1,486.3,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,rich_3535,False,464,18,1,486.6,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,rich_3675,False,0,28,1,312.9,,
+arm_N_noskill,rich_3676,True,1098,24,0,303.8,,
+arm_N_noskill,rich_3718,True,766,11,0,159.4,,
+arm_N_noskill,rich_3772,False,836,16,124,785.6,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,rich_3777,False,0,28,1,211.3,,
+arm_N_noskill,rich_3782,False,1130,23,1,478.6,,
+arm_N_noskill,rich_3882,True,502,11,0,132.7,,
+arm_N_noskill,rich_3894,True,594,14,0,192.0,,
+arm_N_noskill,rich_3905,True,626,18,0,95.9,,
+arm_N_noskill,rich_3930,False,2686,24,2,487.0,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,rich_3934,False,4100,25,1,471.3,,
+arm_N_noskill,rich_3935,False,1055,13,1,416.8,,
+arm_N_noskill,rich_3938,False,0,28,1,278.0,,
+arm_N_noskill,rich_3942,False,0,13,-1,483.7,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,rich_3944,False,2421,18,1,413.6,,
+arm_N_noskill,rich_3953,False,1347,15,1,413.2,,
+arm_N_noskill,rich_4006,False,708,12,124,718.7,,
+arm_N_noskill,rich_4070,False,1844,28,1,283.3,,
+arm_N_noskill,rich_4075,False,305,28,1,253.8,,
+arm_N_noskill,rich_4076,False,433,28,1,415.8,,
+arm_N_noskill,rich_4077,True,323,21,0,261.5,,
+arm_N_noskill,rich_4079,False,0,28,1,278.0,,
+arm_N_think8192,fastapi_11194,False,825,28,1,329.4,,
+arm_N_think8192,fastapi_13537,True,823,19,0,341.6,,
+arm_N_think8192,fastapi_13920,False,3899,15,1,426.9,,
+arm_N_think8192,fastapi_14258,False,514,23,1,191.3,,
+arm_N_think8192,fastapi_14301,False,0,9,-1,481.4,,Agent exceeded session timeout (8.0 min)
+arm_N_think8192,fastapi_14306,False,3143,28,1,257.4,,
+arm_N_think8192,fastapi_14372,True,525,28,0,231.2,,
+arm_N_think8192,fastapi_14419,False,548,10,2,313.2,,"Sandbox execution error: litellm.ContextWindowExceededError: litellm.BadRequestError: ContextWindowExceededError: OpenAIException - This model's maximum context length is 32768 tokens. However, you requested 16384 output tokens and your prompt contains at least 16385 input tokens, for a total of at least 32769 tokens. Please reduce the length of the input prompt or the number of requested output t"
+arm_N_think8192,fastapi_14448,False,1487,12,2,484.8,,Agent exceeded session timeout (8.0 min)
+arm_N_think8192,fastapi_14458,True,2701,13,0,265.0,,
+arm_N_think8192,fastapi_14463,True,744,13,0,150.2,,
+arm_N_think8192,fastapi_14479,False,521,15,1,143.8,,
+arm_N_think8192,fastapi_14487,False,0,22,-1,130.6,,"Sandbox execution error: litellm.ContextWindowExceededError: litellm.BadRequestError: ContextWindowExceededError: OpenAIException - This model's maximum context length is 32768 tokens. However, you requested 16384 output tokens and your prompt contains at least 16385 input tokens, for a total of at least 32769 tokens. Please reduce the length of the input prompt or the number of requested output t"
+arm_N_think8192,fastapi_14492,True,388,7,0,54.5,,
+arm_N_think8192,fastapi_14616,False,1800,28,1,426.5,,
+arm_N_think8192,fastapi_14786,True,403,8,0,67.5,,
+arm_N_think8192,fastapi_14794,True,790,11,0,429.6,,
+arm_N_think8192,fastapi_14873,False,752,28,1,333.3,,
+arm_N_think8192,fastapi_14986,False,1190,23,1,232.0,,
+arm_N_think8192,fastapi_15280,False,0,28,-1,481.6,,Agent exceeded session timeout (8.0 min)
+arm_N_think8192,fastapi_15588,False,3489,20,1,294.2,,
+arm_N_think8192,fastapi_15589,True,2495,28,0,485.6,,
+arm_N_think8192,fastapi_15661,False,0,10,-1,167.6,,"Sandbox execution error: litellm.ContextWindowExceededError: litellm.BadRequestError: ContextWindowExceededError: OpenAIException - This model's maximum context length is 32768 tokens. However, you requested 16384 output tokens and your prompt contains at least 16385 input tokens, for a total of at least 32769 tokens. Please reduce the length of the input prompt or the number of requested output t"
+arm_N_think8192,fastapi_15800,False,0,28,1,207.9,,
+arm_N_think8192,fastapi_5077,True,2302,28,0,344.2,,
+arm_N_think8192,fastapi_5624,True,1989,28,0,345.3,,
+arm_N_think8192,fastapi_9425,True,587,26,0,268.5,,
+arm_N_think8192,fastapi_9555,True,1687,12,0,234.7,,
+arm_N_think8192,fastapi_9753,False,4877,28,1,395.6,,
+arm_N_think8192,rich_2725,True,2398,28,0,481.9,,
+arm_N_think8192,rich_2943,True,399,23,0,134.9,,
+arm_N_think8192,rich_3006,True,557,13,0,83.9,,
+arm_N_think8192,rich_3043,True,448,11,0,244.6,,
+arm_N_think8192,rich_3052,False,3390,11,1,228.6,,
+arm_N_think8192,rich_3061,False,1900,28,1,423.3,,
+arm_N_think8192,rich_3063,False,4747,28,1,483.4,,Agent exceeded session timeout (8.0 min)
+arm_N_think8192,rich_3067,True,652,25,0,236.0,,
+arm_N_think8192,rich_3105,False,0,13,-1,480.9,,Agent exceeded session timeout (8.0 min)
+arm_N_think8192,rich_3180,False,541,14,1,483.6,,Agent exceeded session timeout (8.0 min)
+arm_N_think8192,rich_3278,True,318,16,0,340.0,,
+arm_N_think8192,rich_3454,True,654,16,0,223.7,,
+arm_N_think8192,rich_3468,False,7161,18,1,332.0,,"Sandbox execution error: litellm.ContextWindowExceededError: litellm.BadRequestError: ContextWindowExceededError: OpenAIException - This model's maximum context length is 32768 tokens. However, you requested 16384 output tokens and your prompt contains at least 16385 input tokens, for a total of at least 32769 tokens. Please reduce the length of the input prompt or the number of requested output t"
+arm_N_think8192,rich_3470,False,0,26,-1,509.9,,Agent exceeded session timeout (8.0 min)
+arm_N_think8192,rich_3471,False,733,16,1,494.0,,Agent exceeded session timeout (8.0 min)
+arm_N_think8192,rich_3472,False,0,28,-1,480.9,,Agent exceeded session timeout (8.0 min)
+arm_N_think8192,rich_3480,False,874,20,124,783.1,,Agent exceeded session timeout (8.0 min)
+arm_N_think8192,rich_3506,False,0,7,-1,464.2,,"Sandbox execution error: litellm.ContextWindowExceededError: litellm.BadRequestError: ContextWindowExceededError: OpenAIException - This model's maximum context length is 32768 tokens. However, you requested 16384 output tokens and your prompt contains at least 16385 input tokens, for a total of at least 32769 tokens. Please reduce the length of the input prompt or the number of requested output t"
+arm_N_think8192,rich_3518,True,528,16,0,172.2,,
+arm_N_think8192,rich_3521,False,0,14,-1,480.9,,Agent exceeded session timeout (8.0 min)
+arm_N_think8192,rich_3535,False,0,10,-1,314.0,,"Sandbox execution error: litellm.ContextWindowExceededError: litellm.BadRequestError: ContextWindowExceededError: OpenAIException - This model's maximum context length is 32768 tokens. However, you requested 16384 output tokens and your prompt contains at least 16385 input tokens, for a total of at least 32769 tokens. Please reduce the length of the input prompt or the number of requested output t"
+arm_N_think8192,rich_3675,False,699,20,1,194.1,,
+arm_N_think8192,rich_3676,True,1219,19,0,274.7,,
+arm_N_think8192,rich_3718,True,766,15,0,192.6,,
+arm_N_think8192,rich_3772,False,409,8,124,638.2,,"Sandbox execution error: litellm.ContextWindowExceededError: litellm.BadRequestError: ContextWindowExceededError: OpenAIException - This model's maximum context length is 32768 tokens. However, you requested 16384 output tokens and your prompt contains at least 16385 input tokens, for a total of at least 32769 tokens. Please reduce the length of the input prompt or the number of requested output t"
+arm_N_think8192,rich_3777,False,703,28,1,420.1,,
+arm_N_think8192,rich_3782,False,459,18,1,253.3,,"Sandbox execution error: litellm.ContextWindowExceededError: litellm.BadRequestError: ContextWindowExceededError: OpenAIException - This model's maximum context length is 32768 tokens. However, you requested 16384 output tokens and your prompt contains at least 16385 input tokens, for a total of at least 32769 tokens. Please reduce the length of the input prompt or the number of requested output t"
+arm_N_think8192,rich_3882,False,0,23,-1,436.8,,Agent exceeded turns budget (80 turns)
+arm_N_think8192,rich_3894,True,586,14,0,165.5,,
+arm_N_think8192,rich_3905,True,1208,28,0,387.8,,
+arm_N_think8192,rich_3930,False,3532,16,1,482.5,,Agent exceeded session timeout (8.0 min)
+arm_N_think8192,rich_3934,False,1862,28,1,485.5,,Agent exceeded session timeout (8.0 min)
+arm_N_think8192,rich_3935,False,4833,28,1,355.2,,
+arm_N_think8192,rich_3938,False,466,28,1,476.8,,
+arm_N_think8192,rich_3942,False,660,21,1,484.0,,Agent exceeded session timeout (8.0 min)
+arm_N_think8192,rich_3944,False,0,19,-1,480.9,,Agent exceeded session timeout (8.0 min)
+arm_N_think8192,rich_3953,False,708,14,1,364.5,,
+arm_N_think8192,rich_4006,False,3499,19,1,450.2,,
+arm_N_think8192,rich_4070,False,2798,17,1,482.6,,Agent exceeded session timeout (8.0 min)
+arm_N_think8192,rich_4075,False,1045,28,1,334.4,,
+arm_N_think8192,rich_4076,False,2077,28,1,355.7,,
+arm_N_think8192,rich_4077,True,350,18,0,219.3,,
+arm_N_think8192,rich_4079,False,0,28,1,288.8,,
+arm_N_editorder,fastapi_11194,True,2713,28,0,329.4,,
+arm_N_editorder,fastapi_13537,True,823,17,0,255.5,,
+arm_N_editorder,fastapi_13920,False,2944,23,1,411.3,,
+arm_N_editorder,fastapi_14258,False,1327,28,1,337.4,,Agent exceeded tool call budget (28 calls)
+arm_N_editorder,fastapi_14301,True,613,12,0,116.2,,
+arm_N_editorder,fastapi_14306,False,3315,27,1,412.8,,
+arm_N_editorder,fastapi_14372,True,1488,28,0,288.1,,
+arm_N_editorder,fastapi_14419,False,0,24,-1,481.5,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,fastapi_14448,False,649,17,1,486.6,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,fastapi_14458,True,3362,13,0,485.1,,
+arm_N_editorder,fastapi_14463,True,744,13,0,124.3,,
+arm_N_editorder,fastapi_14479,False,521,12,1,129.2,,
+arm_N_editorder,fastapi_14487,False,756,28,1,282.5,,
+arm_N_editorder,fastapi_14492,True,388,8,0,54.9,,
+arm_N_editorder,fastapi_14616,True,898,28,0,466.5,,
+arm_N_editorder,fastapi_14786,True,403,13,0,92.9,,
+arm_N_editorder,fastapi_14794,True,790,12,0,153.2,,
+arm_N_editorder,fastapi_14873,True,2381,28,0,384.3,,
+arm_N_editorder,fastapi_14986,False,2448,28,1,419.2,,
+arm_N_editorder,fastapi_15280,False,3841,28,1,430.7,,
+arm_N_editorder,fastapi_15588,False,1506,19,1,351.7,,
+arm_N_editorder,fastapi_15589,False,2567,28,1,485.2,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,fastapi_15661,False,3552,23,2,484.8,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,fastapi_15800,False,0,28,1,283.6,,
+arm_N_editorder,fastapi_5077,True,908,24,0,331.6,,
+arm_N_editorder,fastapi_5624,False,0,28,1,295.7,,
+arm_N_editorder,fastapi_9425,True,491,25,0,320.4,,
+arm_N_editorder,fastapi_9555,True,2346,28,0,336.8,,
+arm_N_editorder,fastapi_9753,False,5419,28,1,480.4,,
+arm_N_editorder,rich_2725,True,608,16,0,207.1,,
+arm_N_editorder,rich_2943,True,399,19,0,126.3,,
+arm_N_editorder,rich_3006,True,557,14,0,124.6,,
+arm_N_editorder,rich_3043,False,0,14,-1,480.9,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,rich_3052,False,2958,11,1,211.7,,
+arm_N_editorder,rich_3061,False,2425,20,1,318.5,,
+arm_N_editorder,rich_3063,False,282,28,1,483.4,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,rich_3067,True,652,26,0,360.0,,
+arm_N_editorder,rich_3105,False,4360,28,1,449.1,,
+arm_N_editorder,rich_3180,False,719,15,1,483.6,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,rich_3278,True,321,15,0,254.8,,
+arm_N_editorder,rich_3454,False,633,5,1,483.4,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,rich_3468,False,0,24,-1,387.5,,Agent exceeded turns budget (80 turns)
+arm_N_editorder,rich_3470,False,1156,28,1,387.2,,
+arm_N_editorder,rich_3471,False,1382,24,1,345.1,,
+arm_N_editorder,rich_3472,False,0,28,-1,480.9,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,rich_3480,True,1159,24,0,328.7,,
+arm_N_editorder,rich_3506,False,0,14,-1,480.9,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,rich_3518,True,528,19,0,181.0,,
+arm_N_editorder,rich_3521,False,0,12,-1,481.0,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,rich_3535,False,464,14,1,330.2,,
+arm_N_editorder,rich_3675,False,699,28,1,410.7,,
+arm_N_editorder,rich_3676,False,1134,28,1,379.2,,
+arm_N_editorder,rich_3718,True,3578,20,0,483.4,,
+arm_N_editorder,rich_3772,False,1290,22,124,782.3,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,rich_3777,False,1331,28,1,291.4,,
+arm_N_editorder,rich_3782,False,1586,23,1,484.2,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,rich_3882,True,502,8,0,119.8,,
+arm_N_editorder,rich_3894,True,1221,13,0,186.6,,
+arm_N_editorder,rich_3905,True,626,11,0,113.9,,
+arm_N_editorder,rich_3930,False,2667,24,2,483.7,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,rich_3934,False,929,9,1,485.4,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,rich_3935,False,2484,19,1,485.2,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,rich_3938,False,499,28,1,484.0,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,rich_3942,False,0,13,-1,529.8,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,rich_3944,False,1338,19,1,508.7,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,rich_3953,False,0,10,-1,481.5,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,rich_4006,False,501,12,124,782.1,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,rich_4070,False,1844,28,1,443.3,,
+arm_N_editorder,rich_4075,False,0,28,1,355.1,,
+arm_N_editorder,rich_4076,False,0,28,-1,481.0,,Agent exceeded session timeout (8.0 min)
+arm_N_editorder,rich_4077,True,395,16,0,116.9,,
+arm_N_editorder,rich_4079,False,411,28,1,329.1,,

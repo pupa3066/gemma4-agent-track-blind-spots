@@ -1,0 +1,11 @@
+arm_N_noskill              resolved 28/72 | ended at the 8-minute limit 34 | median completion tokens 6621.0 | failure stages {'search': 8, 'edit_target': 18, 'edit_quality': 17, 'read': 1}
+arm_N_think0               resolved 17/72 | ended at the 8-minute limit  8 | median completion tokens 1637.0 | failure stages {'read': 5, 'search': 10, 'edit_target': 21, 'edit_quality': 19}
+arm_N_think1024            resolved 25/72 | ended at the 8-minute limit 29 | median completion tokens 6131.5 | failure stages {'edit_target': 21, 'search': 9, 'edit_quality': 15, 'read': 2}
+arm_CP31_completeness      resolved 27/72 | ended at the 8-minute limit 33 | median completion tokens 6507.5 | failure stages {'search': 10, 'edit_quality': 12, 'edit_target': 22, 'read': 1}
+
+N-think0 vs N: (0, 11, 0.0009765625)
+N-think1024 vs N: (4, 7, 0.548828125)
+CP31 every-hunk touched, 39 multi-hunk tasks: CP31 9 vs N 7: (2, 0, 0.5)
+CP31 resolved vs N (secondary): (1, 2, 1)
+Holm-adjusted p (think0, think1024, CP31 hunks): [0.0029, 1, 1]
+N-think1024 vs N-think0 (secondary): (10, 2, 0.03857421875)

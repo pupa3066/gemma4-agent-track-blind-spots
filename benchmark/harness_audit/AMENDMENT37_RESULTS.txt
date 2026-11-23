@@ -1,0 +1,12 @@
+screening tasks with a result in all three arms: 39 of 39 (missing per arm: {'arm_N_noskill': [], 'arm_N_check_every_edit': [], 'arm_N_lean_output': []})
+arm_N_noskill            resolved 25/39 | ended at the 8-minute limit  7 | final patch breaks compile/import  0 | mean minutes 5.43 | median completion tokens 5171 | edit_file calls 86, lacking old_string 30 in 5 tasks
+arm_N_check_every_edit   resolved 31/39 | ended at the 8-minute limit 10 | final patch breaks compile/import  0 | mean minutes 5.30 | median completion tokens 6147 | edit_file calls 91, lacking old_string 23 in 3 tasks
+arm_N_lean_output        resolved 26/39 | ended at the 8-minute limit 11 | final patch breaks compile/import  0 | mean minutes 4.99 | median completion tokens 5487 | edit_file calls 101, lacking old_string 31 in 4 tasks
+
+Primary 1, resolved V2 vs N (only V2, only N, p): (7, 1, 0.0703125)
+Primary 2, final patch breaks compile/import, N vs V2 (only N, only V2, p): (0, 0, 1.0)  prediction: fewer with V2
+Primary 3, ended at the 8-minute limit, N vs LO (only N, only LO, p): (1, 5, 0.21875)  prediction: fewer with LO
+Holm-adjusted p (V2 resolved, V2 broken final patch, LO time limit): [0.2109, 1, 0.4375]
+Secondary, resolved LO vs N: (3, 2, 1)
+Screening rule arm_N_check_every_edit: only-arm wins 7, only-N wins 1 -> KEPT for the 72-task confirmation
+Screening rule arm_N_lean_output: only-arm wins 3, only-N wins 2 -> KEPT for the 72-task confirmation
