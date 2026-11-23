@@ -13,6 +13,9 @@ Chunk Length, Missing Async Code".
 | Chunks past the embedder window hide code | Best-segment scoring on identical chunks fixed 56 questions and broke 2 (p = 1.2e-14) | `benchmark/CONFOUND_words400*.json` |
 | The pattern holds on the toolkit's own repository | Same direction, N=34 | `benchmark/kb_selftest/` |
 | Why two agent submissions scored 0 | The harness rejects a skill named `repo_navigation` (names must be lowercase kebab-case); the agent never compiled | `benchmark/gemma_agent/selftest_results/` |
+| Turning thinking off hurts the Gemma 4 31B agent | Official harness, 8-minute limit, 28 tool calls, 72 locally scorable tasks, one session: thinking budget 4096 resolved 28 of 72, thinking off 17 of 72 (11 tasks only with thinking, 0 only without; exact McNemar p = 0.001, Holm p = 0.003 within its amendment, Holm p = 0.037 across all 43 registered tests). Budget 1024 resolved 25 of 72 (p = 0.55) | `benchmark/harness_audit/AMENDMENT30_RESULTS.txt`, `amendment30_diag_summary.csv` |
+| Most agent changes show no detectable effect, and a 72-task session cannot detect small ones | 43 registered primary tests (amendments 1 to 37) corrected together: 6 pass Holm, of which 2 are agent tests. Identical arm N sessions disagree on 4, 10 and 10 of 72 tasks; at that noise a 72-task session detects a net gain of about 13 tasks with 80 percent power (exact McNemar, alpha 0.05) | `benchmark/harness_audit/FAMILY_WISE_RESULTS.txt`, `family_wise_all_amendments.py` |
+| Checking every edit is the open lead (screening only) | Gemma 4 31B, 39-task screening set, one session: check every edit resolved 31 of 39, arm N 25 of 39 (7 vs 1, exact McNemar p = 0.070; Holm 1.0 across all 43). A 72-task confirmation in a new session is registered (amendments 39 and 40) | `benchmark/harness_audit/AMENDMENT37_RESULTS.txt`, `research/PREREG_20day_agent_plan.md` |
 
 ## Reproduce
 

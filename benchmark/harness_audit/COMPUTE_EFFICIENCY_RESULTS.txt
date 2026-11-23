@@ -1,0 +1,44 @@
+G129_grep          session S_all129_grep     scorable tasks present 72  resolved 27
+N129_noskill       session S_all129_noskill  scorable tasks present 72  resolved 26
+G67_grep           session S_67fa            scorable tasks present 29  resolved 12
+B72_budget         session S_budget72        scorable tasks present 72  resolved 30
+A30_N              session S_a30             scorable tasks present 72  resolved 28
+A30_think0         session S_a30             scorable tasks present 72  resolved 17
+A30_think1024      session S_a30             scorable tasks present 72  resolved 25
+A30_CP31           session S_a30             scorable tasks present 72  resolved 27
+A32_N_noskill      session S_a32             scorable tasks present 72  resolved 26
+A32_N_think8192    session S_a32             scorable tasks present 72  resolved 25
+A32_N_editorder    session S_a32             scorable tasks present 72  resolved 26
+
+tasks present in every 31B run: 29 of 72
+  always solved across all 11 runs: 12
+  never  solved across all 11 runs: 33
+  flip   solved across all 11 runs: 27
+
+agent seconds over all 31B runs: 279438; on always/never tasks 172236 (61.6%); on never-solved tasks 145592 (52.1%)
+  mean seconds per task-run, always: 210 (n = 127)
+  mean seconds per task-run, never: 427 (n = 341)
+  mean seconds per task-run, flip: 382 (n = 281)
+
+Back-test (selection excludes every run from the compared arms' sessions):
+comparison | full 72: only-a, only-b, p | rule flip-only: tasks, only-a, only-b, p | rule drop-never: tasks, only-a, only-b, p
+A30_think0 vs A30_N | 72: 0, 11, 0.000977 | 21: 0, 7, 0.0156 | 37: 0, 10, 0.00195
+A30_think1024 vs A30_N | 72: 4, 7, 0.549 | 21: 3, 5, 0.727 | 37: 3, 6, 0.508
+A30_CP31 vs A30_N | 72: 1, 2, 1 | 21: 1, 0, 1 | 37: 1, 1, 1
+B72_budget vs G129_grep | 72: 6, 3, 0.508 | 24: 3, 3, 1 | 36: 3, 3, 1
+N129_noskill vs G129_grep | 72: 3, 4, 1 | 27: 3, 4, 1 | 39: 3, 4, 1
+A32_N_think8192 vs A32_N_noskill | 72: 4, 5, 1 | 25: 3, 5, 0.727 | 38: 4, 5, 1
+A32_N_editorder vs A32_N_noskill | 72: 7, 7, 1 | 25: 5, 7, 0.774 | 38: 6, 7, 1
+
+E4B: 5 runs, tasks common to all 46; always 0, never 37, flip 9
+31B never-solved tasks: ['fastapi_13920', 'fastapi_14258', 'fastapi_14306', 'fastapi_14448', 'fastapi_14479', 'fastapi_14487', 'fastapi_14986', 'fastapi_15280', 'fastapi_15588', 'fastapi_15661', 'fastapi_15800', 'rich_3052', 'rich_3061', 'rich_3105', 'rich_3180', 'rich_3468', 'rich_3471', 'rich_3472', 'rich_3521', 'rich_3535', 'rich_3675', 'rich_3772', 'rich_3782', 'rich_3930', 'rich_3934', 'rich_3935', 'rich_3938', 'rich_3942', 'rich_3944', 'rich_3953', 'rich_4006', 'rich_4070', 'rich_4076']
+noise, same N config in two sessions: A30_N vs N129_noskill: resolved 28 vs 26, discordant 3 + 1 = 4 of 72
+noise, same N config in two sessions: A30_N vs A32_N_noskill: resolved 28 vs 26, discordant 6 + 4 = 10 of 72
+noise, same N config in two sessions: A32_N_noskill vs N129_noskill: resolved 26 vs 26, discordant 5 + 5 = 10 of 72
+A30_N: agent hours over 72 tasks 7.94; on the 33 never-solved tasks 4.22 (53%)
+A30_think0: agent hours over 72 tasks 4.11; on the 33 never-solved tasks 1.79 (44%)
+A30_think1024: agent hours over 72 tasks 7.98; on the 33 never-solved tasks 4.17 (52%)
+A30_CP31: agent hours over 72 tasks 8.14; on the 33 never-solved tasks 4.18 (51%)
+A32_N_noskill: agent hours over 72 tasks 7.18; on the 33 never-solved tasks 3.88 (54%)
+A32_N_think8192: agent hours over 72 tasks 6.84; on the 33 never-solved tasks 3.40 (50%)
+A32_N_editorder: agent hours over 72 tasks 7.25; on the 33 never-solved tasks 3.99 (55%)

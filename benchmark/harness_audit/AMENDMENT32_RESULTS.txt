@@ -1,0 +1,11 @@
+paired tasks with a result in all three arms: 72 (missing per arm: {'arm_N_noskill': [], 'arm_N_think8192': [], 'arm_N_editorder': []})
+arm_N_noskill      resolved 26/72 | ended at the 8-minute limit 23 | mean minutes per task 5.98 | edit_file calls 208, lacking old_string 60 (29%), in 8 tasks | written old_string first 3/208
+arm_N_think8192    resolved 25/72 | ended at the 8-minute limit 20 | mean minutes per task 5.70 | edit_file calls 254, lacking old_string 112 (44%), in 7 tasks | written old_string first 1/254
+arm_N_editorder    resolved 26/72 | ended at the 8-minute limit 25 | mean minutes per task 6.05 | edit_file calls 254, lacking old_string 117 (46%), in 8 tasks | written old_string first 10/254
+
+Primary 1, resolved N-think8192 vs N (wins, losses, p): (4, 5, 1)
+Primary 2, broken edit-call share N-editorder 117/254 vs N 60/208: Fisher p = 0.0001717
+Holm-adjusted p (think8192 resolved, editorder broken share): [1, 0.0003]
+Secondary, resolved N-editorder vs N: (7, 7, 1)
+Entry rule arm_N_think8192: more resolved than N and mean minutes 5.70 <= N's 5.98 -> N stays
+Entry rule arm_N_editorder: more resolved than N and mean minutes 6.05 <= N's 5.98 -> N stays

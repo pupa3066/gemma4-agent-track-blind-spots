@@ -1,0 +1,151 @@
+FAMILY-WISE ERROR ACROSS THE AMENDMENT SERIES (research/PREREG_20day_agent_plan.md, amendments 1 to 38)
+Script: benchmark/harness_audit/family_wise_all_amendments.py. Exact two-sided McNemar unless stated.
+Inclusion: every registered primary or co-primary test with an outcome. Excluded: registered secondaries,
+decision rules without a test (amendment 3), amendments with no outcome (10, 26, 28, 29 four-arm, 35, 38),
+leaderboard permutation tests (never reached three replicates). 'counts a / b' = resolved (or metric) per arm;
+'only a / only b' = discordant tasks. 'recorded' = value written in the plan or its analysis output.
+
+# | amend | model | arms (a vs b) | metric | test | N | a | b | only a | only b | p | recorded | source | Holm | BH
+1 | A1 (instr. 1) | 31B | L vs N | resolved | exact McNemar | 16 | 4 | 4 | 1 | 1 | 1 | - | recomputed | 1 | 1  [BM25 skill defective (amendment 4)]
+2 | A1 (instr. 1) | 31B | L vs C50 | resolved | exact McNemar | 16 | 4 | 6 | 0 | 2 | 0.5 | - | recomputed | 1 | 1  [BM25 skill defective (amendment 4); outcome only in file]
+3 | A1 (instr. 1) | 31B | L vs A0 | resolved | exact McNemar | 16 | 4 | 5 | 0 | 1 | 1 | - | recomputed | 1 | 1  [BM25 skill defective (amendment 4); outcome only in file]
+4 | A2 | E4B | L-E4B vs N-E4B | resolved | exact McNemar | 16 | 2 | 1 | 1 | 0 | 1 | 1 | recomputed | 1 | 1  [BM25 skill defective (amendment 4)]
+5 | A2 | E4B vs 31B | L-E4B vs L | resolved | exact McNemar | 16 | 2 | 4 | 0 | 2 | 0.5 | 0.5 | recomputed | 1 | 1  [BM25 skill defective (amendment 4)]
+6 | A2 | E4B vs 31B | N-E4B vs N | resolved | exact McNemar | 16 | 1 | 4 | 0 | 3 | 0.25 | 0.25 | recomputed | 1 | 0.8958
+7 | A5 | 31B | G vs N | resolved | exact McNemar | 16 | 5 | 4 | 2 | 1 | 1 | 1 | recomputed | 1 | 1
+8 | A5 | E4B | G-E4B vs N-E4B | resolved | exact McNemar | 16 | 1 | 1 | 1 | 1 | 1 | 1 | recomputed | 1 | 1
+9 | A6 | E4B | S-E4B vs G-E4B | resolved | exact McNemar | 16 | 1 | 1 | 1 | 1 | 1 | 1 | recomputed | 1 | 1
+10 | A7 | 31B | G vs N (129 published) | resolved | exact McNemar | 129 | 30 | 28 | 5 | 3 | 0.7266 | 0.73 | recomputed | 1 | 1
+11 | A8 | E4B | T-E4B vs S-E4B | resolved | exact McNemar | 16 | 1 | 1 | 0 | 0 | 1 | 1 | recomputed | 1 | 1
+12 | A9 | 31B | G vs N (67 fastapi, fresh) | resolved | exact McNemar | 67 | 14 | 15 | 2 | 3 | 1 | 1 | recomputed | 1 | 1
+13 | A11a | 31B | G vs N (129) | total tokens per task | Wilcoxon signed-rank | 129 |  |  |  |  | 0.36 | 0.36 | as recorded | 1 | 1
+14 | A11a | 31B | G vs N (67 fastapi) | total tokens per task | Wilcoxon signed-rank | 67 |  |  |  |  | 0.22 | 0.22 | as recorded | 1 | 0.86
+15 | A11a | E4B | G-E4B vs N-E4B | total tokens per task | Wilcoxon signed-rank | 16 |  |  |  |  | 0.8 | 0.8 | as recorded | 1 | 1
+16 | A11b | 31B | W vs G | total tokens per task | Wilcoxon signed-rank | 16 |  |  |  |  | 0.47 | 0.47 | as recorded | 1 | 1
+17 | A11b | 31B | W vs G | resolved | exact McNemar | 16 | 4 | 5 | 0 | 1 | 1 | 1 | recomputed | 1 | 1
+18 | A11b | E4B | W-E4B vs G-E4B | total tokens per task | Wilcoxon signed-rank | 16 |  |  |  |  | 0.07 | 0.07 | as recorded | 1 | 0.3359
+19 | A11b | E4B | W-E4B vs G-E4B | resolved | exact McNemar | 16 | 2 | 1 | 1 | 0 | 1 | 1 | recomputed | 1 | 1
+20 | A12a | E4B | W-E4B vs G-E4B (56, fresh) | total tokens per task | Wilcoxon signed-rank | 56 |  |  |  |  | 0.74 | 0.74 | as recorded | 1 | 1
+21 | A12a | E4B | W-E4B vs G-E4B (56, fresh) | resolved | exact McNemar | 56 | 3 | 4 | 1 | 2 | 1 | 1 | recomputed | 1 | 1
+22 | A13/15/18 | 31B | F vs G (11 new-file tasks) | resolved | exact McNemar | 11 | 0 | 0 | 0 | 0 | 1 | 1 | as recorded | 1 | 1  [F per-task file not in repository]
+23 | A13/15/18 | 31B | F vs G (16-task set) | resolved | exact McNemar | 16 | 4 | 5 | ? | ? | 1 | 1 | as recorded | 1 | 1  [F per-task file not in repository]
+24 | A14/15/17 | 31B | V vs G (16-task set) | resolved | exact McNemar | 16 | 4 | 5 | ? | ? | 1 | 1 | as recorded | 1 | 1  [V per-task file not in repository]
+25 | A15/17 | 31B | B vs G (16-task set) | resolved | exact McNemar | 16 | 6 | 5 | ? | ? | 1 | 1 | as recorded | 1 | 1  [B 16-task per-task file not in repository]
+26 | A18 | 31B | B vs G (72 scorable; G non-concurrent) | resolved | exact McNemar | 72 | 30 | 27 | 6 | 3 | 0.5078 | 0.51 | recomputed | 1 | 1
+27 | A19 | retrieval (bge-small) | BM25 vs dense, full coverage | hit@6 | exact McNemar | 125 | 23 | 39 | 10 | 26 | 0.01133 | 0.011 | recomputed | 0.4192 | 0.0696  [125 real problem statements]
+28 | A20 | E4B | R-E4B vs G-E4B (46 scorable; G non-concurrent) | resolved | exact McNemar | 46 | 3 | 3 | 3 | 3 | 1 | 1 | recomputed | 1 | 1
+29 | A21 | E4B | RC-E4B vs R-E4B (same run) | resolved | exact McNemar | 46 | 5 | 4 | 2 | 1 | 1 | 1 | recomputed | 1 | 1
+30 | A22 | E4B | D1 (files named) vs R-E4B run 1 | resolved | exact McNemar | 46 | 5 | 3 | 3 | 1 | 0.625 | 0.62 | recomputed | 1 | 1  [decision-rule study; comparison non-concurrent]
+31 | A22 | E4B | D1 (files named) vs R-E4B run 2 | resolved | exact McNemar | 46 | 5 | 4 | 2 | 1 | 1 | 1 | recomputed | 1 | 1  [decision-rule study; comparison non-concurrent]
+32 | A30 | 31B | thinking off (0) vs N (4096) | resolved | exact McNemar | 72 | 17 | 28 | 0 | 11 | 0.00098 | 0.001 | recomputed | 0.03711 | 0.006999
+33 | A30 | 31B | thinking 1024 vs N (4096) | resolved | exact McNemar | 72 | 25 | 28 | 4 | 7 | 0.5488 | 0.55 | recomputed | 1 | 1
+34 | A30 | 31B | CP31 vs N (39 multi-hunk tasks) | every reference hunk touched | exact McNemar | 39 | 9 | 7 | 2 | 0 | 0.5 | 0.5 | as recorded | 1 | 1  [counts from AMENDMENT30_RESULTS.txt (needs traces)]
+35 | A32 | 31B | thinking 8192 vs N (4096) | resolved | exact McNemar | 72 | 25 | 26 | 4 | 5 | 1 | 1 | recomputed | 1 | 1
+36 | A32 | 31B | edit-order line vs N | edit_file calls lacking old_string | Fisher exact (calls) | 254/208 calls | 117 | 60 |  |  | 0.00017 | 0.00017 | as recorded | 0.006697 | 0.001477  [counts from AMENDMENT32_RESULTS.txt; OPPOSITE to prediction; calls cluster (anti-conservative)]
+37 | A34 | retrieval (bge-small) | int8_full vs fp32_cap1000, set 1 | m1 hit@6 | exact McNemar | 240 |  |  | 107 | 2 | 1.8e-29 | 1.8e-29 | recomputed | 7.9e-28 | 7.9e-28  [docstring questions]
+38 | A34 | retrieval (bge-small) | binary_full vs fp32_cap1000, set 1 | m1 hit@6 | exact McNemar | 240 |  |  | 95 | 14 | 5.8e-16 | 5.8e-16 | recomputed | 2.4e-14 | 8.3e-15  [docstring questions]
+39 | A34 | retrieval (bge-small) | int8_full vs fp32_cap1000, set 2 | m1 hit@6 | exact McNemar | 240 |  |  | 80 | 4 | 2.1e-19 | 2.1e-19 | recomputed | 8.8e-18 | 4.5e-18  [docstring questions]
+40 | A34 | retrieval (bge-small) | binary_full vs fp32_cap1000, set 2 | m1 hit@6 | exact McNemar | 240 |  |  | 75 | 11 | 7.4e-13 | 7.4e-13 | recomputed | 2.9e-11 | 7.9e-12  [docstring questions]
+41 | A37 | 31B | check every edit (V2) vs N (39 screening) | resolved | exact McNemar | 39 | 31 | 25 | 7 | 1 | 0.07031 | 0.0703 | recomputed | 1 | 0.3359  [screening set]
+42 | A37 | 31B | check every edit (V2) vs N (39 screening) | final patch breaks compile/import | exact McNemar | 39 | 0 | 0 | 0 | 0 | 1 | 1 | as recorded | 1 | 1  [from AMENDMENT37_RESULTS.txt (test_output)]
+43 | A37 | 31B | write less (LO) vs N (39 screening) | ended at 8-minute limit | exact McNemar | 39 | 11 | 7 | 5 | 1 | 0.2188 | 0.2188 | recomputed | 1 | 0.86  [metric: ended at the 8-minute limit (>= 470 s); OPPOSITE to prediction]
+
+Recomputed p vs recorded p mismatches (beyond rounding): none
+
+ALL registered primary tests together (rows with raw p < 0.2 listed): m = 43; raw p < 0.05: 7; Holm < 0.05: 6; BH (FDR 0.05) < 0.05: 6
+  A34         int8_full vs fp32_cap1000, set 1                     m1 hit@6                     p  1.8e-29  Holm  7.9e-28  BH  7.9e-28
+  A34         int8_full vs fp32_cap1000, set 2                     m1 hit@6                     p  2.1e-19  Holm  8.8e-18  BH  4.5e-18
+  A34         binary_full vs fp32_cap1000, set 1                   m1 hit@6                     p  5.8e-16  Holm  2.4e-14  BH  8.3e-15
+  A34         binary_full vs fp32_cap1000, set 2                   m1 hit@6                     p  7.4e-13  Holm  2.9e-11  BH  7.9e-12
+  A32         edit-order line vs N                                 edit_file calls lacking old_ p  0.00017  Holm 0.006697  BH 0.001477
+  A30         thinking off (0) vs N (4096)                         resolved                     p  0.00098  Holm  0.03711  BH 0.006999
+  A19         BM25 vs dense, full coverage                         hit@6                        p  0.01133  Holm   0.4192  BH   0.0696
+  A11b        W-E4B vs G-E4B                                       total tokens per task        p     0.07  Holm        1  BH   0.3359
+  A37         check every edit (V2) vs N (39 screening)            resolved                     p  0.07031  Holm        1  BH   0.3359
+
+Sensitivity 1, agent tests only: m = 38; raw p < 0.05: 2; Holm < 0.05: 2; BH (FDR 0.05) < 0.05: 2
+  A32         edit-order line vs N                                 edit_file calls lacking old_ p  0.00017  Holm 0.006526  BH 0.006526
+  A30         thinking off (0) vs N (4096)                         resolved                     p  0.00098  Holm  0.03613  BH  0.01855
+  A11b        W-E4B vs G-E4B                                       total tokens per task        p     0.07  Holm        1  BH    0.668
+  A37         check every edit (V2) vs N (39 screening)            resolved                     p  0.07031  Holm        1  BH    0.668
+
+Sensitivity 2, agent resolved-task McNemar tests only: m = 28; raw p < 0.05: 1; Holm < 0.05: 1; BH (FDR 0.05) < 0.05: 1
+  A30         thinking off (0) vs N (4096)                         resolved                     p  0.00098  Holm  0.02734  BH  0.02734
+  A37         check every edit (V2) vs N (39 screening)            resolved                     p  0.07031  Holm        1  BH   0.9844
+
+Sensitivity 3, agent family declared in amendment 24 (tests registered after it): m = 8; raw p < 0.05: 2; Holm < 0.05: 2; BH (FDR 0.05) < 0.05: 2
+  A32         edit-order line vs N                                 edit_file calls lacking old_ p  0.00017  Holm 0.001374  BH 0.001374
+  A30         thinking off (0) vs N (4096)                         resolved                     p  0.00098  Holm 0.006836  BH 0.003906
+  A37         check every edit (V2) vs N (39 screening)            resolved                     p  0.07031  Holm   0.4219  BH   0.1875
+
+Sensitivity 4, all of the above plus the 6 companion-registration retrieval primaries as recorded in RESULTS_LEDGER.md: m = 49; Holm < 0.05: 11; BH < 0.05: 13
+  A11b        W-E4B vs G-E4B                                       Holm        1  BH   0.2297
+  A19         BM25 vs dense, full coverage                         Holm   0.4306  BH  0.04335
+  A30         thinking off (0) vs N (4096)                         Holm  0.03809  BH  0.00435
+  A32         edit-order line vs N                                 Holm 0.006869  BH  0.00084
+  A34         int8_full vs fp32_cap1000, set 1                     Holm  9.1e-28  BH  9.1e-28
+  A34         binary_full vs fp32_cap1000, set 1                   Holm  2.7e-14  BH  7.1e-15
+  A34         int8_full vs fp32_cap1000, set 2                     Holm  9.9e-18  BH  3.4e-18
+  A34         binary_full vs fp32_cap1000, set 2                   Holm  3.2e-11  BH  5.2e-12
+  A37         check every edit (V2) vs N (39 screening)            Holm        1  BH   0.2297
+
+SESSION NOISE: identical arm configurations run in different sessions (resolved, paired by task)
+pair | tasks | resolved a / b | only a / only b | discordant | rate
+N (v81_noskill)
+  N16 vs N129 | 16 | 4 / 3 | 1 / 0 | 1 | 0.062
+  N16 vs N67 | 8 | 2 / 3 | 0 / 1 | 1 | 0.125
+  N16 vs A30_N | 9 | 3 / 4 | 1 / 2 | 3 | 0.333
+  N16 vs A32_N | 9 | 3 / 2 | 2 / 1 | 3 | 0.333
+  N16 vs A37_N | 5 | 3 / 2 | 1 / 0 | 1 | 0.200
+  N129 vs N67 | 67 | 14 / 15 | 1 / 2 | 3 | 0.045
+  N129 vs A30_N | 72 | 26 / 28 | 1 / 3 | 4 | 0.056
+  N129 vs A32_N | 72 | 26 / 26 | 5 / 5 | 10 | 0.139
+  N129 vs A37_N | 39 | 26 / 25 | 3 / 2 | 5 | 0.128
+  N67 vs A30_N | 29 | 14 / 15 | 0 / 1 | 1 | 0.034
+  N67 vs A32_N | 29 | 14 / 12 | 3 / 1 | 4 | 0.138
+  N67 vs A37_N | 18 | 14 / 13 | 2 / 1 | 3 | 0.167
+  A30_N vs A32_N | 72 | 28 / 26 | 6 / 4 | 10 | 0.139
+  A30_N vs A37_N | 39 | 28 / 25 | 5 / 2 | 7 | 0.179
+  A32_N vs A37_N | 39 | 26 / 25 | 4 / 3 | 7 | 0.179
+G (v81_grep)
+  G16 vs G129 | 16 | 5 / 3 | 2 / 0 | 2 | 0.125
+  G16 vs G67 | 8 | 3 / 2 | 1 / 0 | 1 | 0.125
+  G129 vs G67 | 67 | 18 / 14 | 4 / 0 | 4 | 0.060
+R-E4B (v81e4b_rank)
+  R-E4B_run1 vs R-E4B_run2 | 46 | 3 / 4 | 2 / 3 | 5 | 0.109
+G-E4B (v81e4b_grep)
+  G-E4B16 vs G-E4B56 | 16 | 1 / 1 | 1 / 1 | 2 | 0.125
+W-E4B (v81e4b_window)
+  W-E4B16 vs W-E4B56 | 16 | 2 / 1 | 1 / 0 | 1 | 0.062
+N pairs restricted to the 72 scorable tasks:
+  N16 vs N129 | 9 | 3 / 2 | 1 / 0 | 1 | 0.111
+  N16 vs N67 | 3 | 1 / 2 | 0 / 1 | 1 | 0.333
+  N16 vs A30_N | 9 | 3 / 4 | 1 / 2 | 3 | 0.333
+  N16 vs A32_N | 9 | 3 / 2 | 2 / 1 | 3 | 0.333
+  N16 vs A37_N | 5 | 3 / 2 | 1 / 0 | 1 | 0.200
+  N129 vs N67 | 29 | 13 / 14 | 1 / 2 | 3 | 0.103
+  N129 vs A30_N | 72 | 26 / 28 | 1 / 3 | 4 | 0.056
+  N129 vs A32_N | 72 | 26 / 26 | 5 / 5 | 10 | 0.139
+  N129 vs A37_N | 39 | 26 / 25 | 3 / 2 | 5 | 0.128
+  N67 vs A30_N | 29 | 14 / 15 | 0 / 1 | 1 | 0.034
+  N67 vs A32_N | 29 | 14 / 12 | 3 / 1 | 4 | 0.138
+  N67 vs A37_N | 18 | 14 / 13 | 2 / 1 | 3 | 0.167
+  A30_N vs A32_N | 72 | 28 / 26 | 6 / 4 | 10 | 0.139
+  A30_N vs A37_N | 39 | 28 / 25 | 5 / 2 | 7 | 0.179
+  A32_N vs A37_N | 39 | 26 / 25 | 4 / 3 | 7 | 0.179
+N pairs with all 72 scorable tasks: [('N129', 'A30_N', 4), ('N129', 'A32_N', 10), ('A30_N', 'A32_N', 10)]; pooled rate 0.1111 (24 of 216 task-pairs)
+All N pairs, scorable overlap pooled: rate 0.1332 (63 of 473)
+
+MINIMUM DETECTABLE DIFFERENCE (exact two-sided McNemar, alpha 0.05, power 0.80, exact enumeration)
+Model: per task, arm a wins with probability d0/2 + delta and loses with d0/2, where d0 is the observed
+between-session discordance rate of identical N runs (noise floor). MDD = n x delta in expected net tasks.
+Reference, same-session arm pairs (different arms, one session): A30_think1024 vs A30_N 11 of 72 discordant; A30_think0 vs A30_N 11 of 72 discordant; A32_think8192 vs A32_N 9 of 72 discordant. Within-session noise is not measured directly (no session ran N twice).
+  d0 = 0.1111 (pooled, the three 72-task N pairs): n=72: net 13.14 tasks (wins 17.14 vs losses 4.00); n=39: net 11.05 tasks (wins 13.22 vs losses 2.17); n=33: net 10.62 tasks (wins 12.45 vs losses 1.83)
+  d0 = 0.0556 (lowest N pair (4 of 72)): n=72: net 10.96 tasks (wins 12.96 vs losses 2.00); n=39: net 9.56 tasks (wins 10.64 vs losses 1.08); n=33: net 9.23 tasks (wins 10.15 vs losses 0.92)
+  d0 = 0.1389 (highest N pair (10 of 72)): n=72: net 14.13 tasks (wins 19.13 vs losses 5.00); n=39: net 11.64 tasks (wins 14.35 vs losses 2.71); n=33: net 11.15 tasks (wins 13.44 vs losses 2.29)
+  d0 = 0.1332 (all N pairs, scorable overlap): n=72: net 13.93 tasks (wins 18.73 vs losses 4.79); n=39: net 11.52 tasks (wins 14.12 vs losses 2.60); n=33: net 11.04 tasks (wins 13.24 vs losses 2.20)
+  d0 = 0.0000 (no noise (d0 = 0)): n=72: net 7.75 tasks (wins 7.75 vs losses 0.00); n=39: net 7.61 tasks (wins 7.61 vs losses 0.00); n=33: net 7.56 tasks (wins 7.56 vs losses 0.00)
+  Power at the observed amendment 37 effect, V2 vs N (7 vs 1 of 39, i.e. p10 = 7/39, p01 = 1/39):
+    n = 33: power 0.338
+    n = 39: power 0.447
+    n = 72: power 0.818

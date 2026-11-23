@@ -1,0 +1,118 @@
+agent,task,resolved,patch_chars,tool_calls,exit_code,seconds,error,harness_error
+arm_N_noskill,fastapi_11194,True,1946,28,0,296.2,,
+arm_N_noskill,fastapi_13537,True,823,14,0,335.9,,
+arm_N_noskill,fastapi_14301,True,613,19,0,306.9,,
+arm_N_noskill,fastapi_14372,True,642,17,0,225.5,,
+arm_N_noskill,fastapi_14419,True,1032,21,0,489.3,,
+arm_N_noskill,fastapi_14458,True,1501,10,0,216.0,,
+arm_N_noskill,fastapi_14463,True,829,12,0,160.3,,
+arm_N_noskill,fastapi_14492,True,388,6,0,46.8,,
+arm_N_noskill,fastapi_14616,False,2796,28,1,365.0,,
+arm_N_noskill,fastapi_14786,True,403,6,0,96.2,,
+arm_N_noskill,fastapi_14794,True,790,15,0,303.0,,
+arm_N_noskill,fastapi_14873,True,2400,28,0,352.6,,
+arm_N_noskill,fastapi_15589,False,3784,28,1,490.0,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,fastapi_5077,False,1527,28,1,398.5,,
+arm_N_noskill,fastapi_5624,False,1963,28,1,342.0,,
+arm_N_noskill,fastapi_9425,True,491,26,0,285.0,,
+arm_N_noskill,fastapi_9555,True,2026,10,0,263.7,,
+arm_N_noskill,fastapi_9753,False,2410,10,1,490.2,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,rich_2725,True,608,22,0,248.4,,
+arm_N_noskill,rich_2943,True,399,19,0,133.7,,
+arm_N_noskill,rich_3006,True,557,14,0,129.2,,
+arm_N_noskill,rich_3043,True,448,19,0,360.7,,
+arm_N_noskill,rich_3063,False,235,28,1,249.5,,
+arm_N_noskill,rich_3067,True,652,11,0,115.0,,
+arm_N_noskill,rich_3278,False,612,8,1,513.6,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,rich_3454,True,654,13,0,448.6,,
+arm_N_noskill,rich_3470,False,0,22,-1,555.9,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,rich_3480,False,313,11,124,786.5,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,rich_3506,False,534,6,1,485.6,,Agent exceeded session timeout (8.0 min)
+arm_N_noskill,rich_3518,True,528,15,0,268.5,,
+arm_N_noskill,rich_3676,False,2915,18,1,245.9,,
+arm_N_noskill,rich_3718,True,766,17,0,154.0,,
+arm_N_noskill,rich_3777,False,1411,28,1,442.0,,
+arm_N_noskill,rich_3882,True,502,14,0,398.2,,
+arm_N_noskill,rich_3894,True,594,10,0,350.6,,
+arm_N_noskill,rich_3905,True,626,11,0,339.2,,
+arm_N_noskill,rich_4075,False,269,28,1,419.8,,
+arm_N_noskill,rich_4077,True,350,20,0,332.5,,
+arm_N_noskill,rich_4079,False,675,28,1,273.6,,
+arm_N_check_every_edit,fastapi_11194,True,2636,28,0,344.5,,
+arm_N_check_every_edit,fastapi_13537,True,823,9,0,294.0,,
+arm_N_check_every_edit,fastapi_14301,True,613,18,0,198.7,,
+arm_N_check_every_edit,fastapi_14372,True,1680,28,0,321.5,,
+arm_N_check_every_edit,fastapi_14419,False,0,14,-1,481.5,,Agent exceeded session timeout (8.0 min)
+arm_N_check_every_edit,fastapi_14458,True,1501,16,0,464.5,,
+arm_N_check_every_edit,fastapi_14463,True,4307,28,0,304.9,,
+arm_N_check_every_edit,fastapi_14492,True,388,8,0,60.5,,
+arm_N_check_every_edit,fastapi_14616,False,2490,28,1,484.9,,Agent exceeded session timeout (8.0 min)
+arm_N_check_every_edit,fastapi_14786,True,403,11,0,115.9,,
+arm_N_check_every_edit,fastapi_14794,True,790,7,0,184.3,,
+arm_N_check_every_edit,fastapi_14873,True,1682,24,0,269.4,,
+arm_N_check_every_edit,fastapi_15589,True,633,19,0,430.7,,
+arm_N_check_every_edit,fastapi_5077,True,1198,26,0,323.0,,
+arm_N_check_every_edit,fastapi_5624,True,746,24,0,471.6,,
+arm_N_check_every_edit,fastapi_9425,True,491,27,0,363.9,,
+arm_N_check_every_edit,fastapi_9555,True,2616,25,0,339.7,,
+arm_N_check_every_edit,fastapi_9753,True,2213,26,0,336.9,,
+arm_N_check_every_edit,rich_2725,True,1098,16,0,483.4,,
+arm_N_check_every_edit,rich_2943,True,399,20,0,135.7,,
+arm_N_check_every_edit,rich_3006,True,557,14,0,145.0,,
+arm_N_check_every_edit,rich_3043,True,448,18,0,283.7,,
+arm_N_check_every_edit,rich_3063,True,380,24,0,386.1,,
+arm_N_check_every_edit,rich_3067,True,652,13,0,121.4,,
+arm_N_check_every_edit,rich_3278,False,320,4,1,483.3,,Agent exceeded session timeout (8.0 min)
+arm_N_check_every_edit,rich_3454,True,653,25,0,471.0,,
+arm_N_check_every_edit,rich_3470,False,1023,21,1,484.2,,Agent exceeded session timeout (8.0 min)
+arm_N_check_every_edit,rich_3480,True,1159,18,0,483.6,,
+arm_N_check_every_edit,rich_3506,False,0,13,-1,480.9,,Agent exceeded session timeout (8.0 min)
+arm_N_check_every_edit,rich_3518,True,528,16,0,142.6,,
+arm_N_check_every_edit,rich_3676,True,1128,20,0,379.7,,
+arm_N_check_every_edit,rich_3718,True,1260,19,0,231.0,,
+arm_N_check_every_edit,rich_3777,False,1437,28,1,399.9,,
+arm_N_check_every_edit,rich_3882,True,502,13,0,99.9,,
+arm_N_check_every_edit,rich_3894,True,594,10,0,121.4,,
+arm_N_check_every_edit,rich_3905,True,626,11,0,154.3,,
+arm_N_check_every_edit,rich_4075,False,0,28,1,420.1,,
+arm_N_check_every_edit,rich_4077,True,323,20,0,228.5,,
+arm_N_check_every_edit,rich_4079,False,457,28,1,483.8,,Agent exceeded session timeout (8.0 min)
+arm_N_lean_output,fastapi_11194,True,992,27,0,321.9,,
+arm_N_lean_output,fastapi_13537,True,823,9,0,184.4,,
+arm_N_lean_output,fastapi_14301,True,1774,28,0,396.8,,
+arm_N_lean_output,fastapi_14372,True,1402,18,0,146.7,,
+arm_N_lean_output,fastapi_14419,True,3682,26,0,484.7,,
+arm_N_lean_output,fastapi_14458,False,1868,9,1,485.9,,Agent exceeded session timeout (8.0 min)
+arm_N_lean_output,fastapi_14463,True,744,10,0,128.8,,
+arm_N_lean_output,fastapi_14492,True,388,9,0,72.7,,
+arm_N_lean_output,fastapi_14616,False,3848,28,1,484.8,,Agent exceeded session timeout (8.0 min)
+arm_N_lean_output,fastapi_14786,True,403,5,0,49.9,,
+arm_N_lean_output,fastapi_14794,True,484,15,0,255.2,,
+arm_N_lean_output,fastapi_14873,True,2300,28,0,340.0,,
+arm_N_lean_output,fastapi_15589,True,5694,28,0,485.0,,
+arm_N_lean_output,fastapi_5077,True,2055,28,0,384.0,,
+arm_N_lean_output,fastapi_5624,False,0,23,-1,481.5,,Agent exceeded session timeout (8.0 min)
+arm_N_lean_output,fastapi_9425,False,642,27,1,484.6,,Agent exceeded session timeout (8.0 min)
+arm_N_lean_output,fastapi_9555,True,1687,10,0,209.2,,
+arm_N_lean_output,fastapi_9753,True,5250,28,0,381.7,,
+arm_N_lean_output,rich_2725,True,608,9,0,152.0,,
+arm_N_lean_output,rich_2943,True,399,27,0,187.2,,
+arm_N_lean_output,rich_3006,True,557,20,0,133.2,,
+arm_N_lean_output,rich_3043,True,448,21,0,328.4,,
+arm_N_lean_output,rich_3063,False,494,5,1,614.4,,Agent exceeded session timeout (8.0 min)
+arm_N_lean_output,rich_3067,True,652,13,0,101.2,,
+arm_N_lean_output,rich_3278,False,0,10,-1,548.3,,Agent exceeded session timeout (8.0 min)
+arm_N_lean_output,rich_3454,True,654,16,0,154.4,,
+arm_N_lean_output,rich_3470,False,1181,25,1,484.3,,Agent exceeded session timeout (8.0 min)
+arm_N_lean_output,rich_3480,False,519,27,124,778.1,,
+arm_N_lean_output,rich_3506,False,1172,19,1,483.7,,Agent exceeded session timeout (8.0 min)
+arm_N_lean_output,rich_3518,True,528,17,0,129.7,,
+arm_N_lean_output,rich_3676,False,1212,28,1,349.3,,
+arm_N_lean_output,rich_3718,True,766,11,0,153.5,,
+arm_N_lean_output,rich_3777,False,0,28,-1,197.8,,Agent exceeded tool call budget (28 calls)
+arm_N_lean_output,rich_3882,True,502,12,0,146.7,,
+arm_N_lean_output,rich_3894,True,594,12,0,123.2,,
+arm_N_lean_output,rich_3905,True,626,17,0,99.8,,
+arm_N_lean_output,rich_4075,False,0,28,1,338.2,,
+arm_N_lean_output,rich_4077,True,325,16,0,130.0,,
+arm_N_lean_output,rich_4079,False,373,28,1,263.6,,
