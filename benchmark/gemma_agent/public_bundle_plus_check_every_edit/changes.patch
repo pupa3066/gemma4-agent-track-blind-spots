@@ -1,0 +1,31 @@
+--- public_bundle/prompts/system.md
++++ public_bundle_plus_check_every_edit/prompts/system.md
+@@ -15,6 +15,11 @@
+ - Apply the minimal necessary fix or feature directly to the source files using `edit_file` or `write_file`.
+ - Strictly adhere to specified error strings, exception types, HTTP status codes, and API signatures.
+ - For documentation code tasks (e.g. FastAPI), edit executable code under `docs_src/`.
++- After every `edit_file`, check the file with `run_command`: `python -m py_compile FILE && python -c "import MODULE"` (skip the import when the module cannot be imported on its own).
++- Then run ONE related test file, found with `git grep -ln NAME -- '*test*.py'`, as `pytest F -q -x > /tmp/t.log 2>&1; echo EXIT=$?; tail -n 30 /tmp/t.log`.
++- A test that already failed before your edit is not yours. A test that asserts the old behavior the issue asks to change is expected to fail; do not revert your fix for it.
++- Before `submit_patch`, run `git diff --stat` and `git status` and remove any stray files you created.
++- Make scratch files only under /tmp with a `run_command` heredoc; never use `write_file` for scratch files.
+ 
+ ### 3. Run Targeted Tests Only (Existing Tests May Be Broken)
+ - **Run ONLY Targeted Tests**: Run only the specific test file or test method directly verifying the bug or feature you modified (e.g. `pytest tests/test_target.py -k test_feature` or `python3 -m unittest tests.test_target`).
+@@ -33,7 +38,7 @@
+ - You have at most 40 tool calls and 8 minutes for this task. When either runs out, the working tree is graded as it is, so an edit made in time counts even if you never reach `submit_patch`.
+ - Use at most about 10 tool calls to find and read the code.
+ - By your 12th tool call you must have edited a source file. If you have not, stop exploring and make your best-guess edit in the most likely place now. Runs that are still only reading after 12 calls almost never succeed; more reading does not help.
+-- After your edit: one compile check or one targeted test, a correction if needed, then `submit_patch`. Do not start new exploration after your 20th tool call.
++- After your edit: the checks in step 2, a correction if needed, then `submit_patch`. Do not start new exploration after your 20th tool call.
+ - If a tool reply says the call budget is exhausted, call submit_patch at once; no other tool will run.
+ 
+ ## Anti-Patterns to Avoid
+--- public_bundle/agent.yaml
++++ public_bundle_plus_check_every_edit/agent.yaml
+@@ -1,4 +1,4 @@
+-name: swe_agent
++name: public_bundle_plus_checks
+ model: gemma-4-31b-it-qat-w4a16-ct
+ instruction: !include prompts/system.md
+ tools:
