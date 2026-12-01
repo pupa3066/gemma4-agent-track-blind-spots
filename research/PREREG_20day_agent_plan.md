@@ -313,7 +313,7 @@ Files: benchmark/gemma_agent/selftest_results/selftest56_v81e4b_window.csv and s
 
 ## Amendment 13 (recorded 2026-11-14 11:56 MT, before any result of the runs named here)
 
-On Pupa's instruction, no leaderboard submission and no new Kaggle notebook until the running self-tests are complete:
+On the author's instruction, no leaderboard submission and no new Kaggle notebook until the running self-tests are complete:
 the tiered-context study runs (research/PREREG_tiered_context_gemma_harness.md, cck-ctx-monolithic-129 and
 cck-ctx-tiered-129) and then the new-files test below. The N upload armed for 2026-11-15 00:00 UTC was disarmed at
 11:55 MT; that slot is skipped, leaving at most 17. The amendment 12 schedule resumes, in order, from the first slot
@@ -337,7 +337,7 @@ more; secondary, share of runs that ran a test. A null is reported as not detect
 
 ## Amendment 15 (recorded 2026-11-14 12:34 MT, before any result of these arms)
 
-Score priority, on Pupa's instruction. The tiered-context runs (cck-ctx-monolithic-129, cck-ctx-tiered-129) were
+Score priority, on the author's instruction. The tiered-context runs (cck-ctx-monolithic-129, cck-ctx-tiered-129) were
 stopped at 12:34 MT, unanalysed; they rerun after a quota reset as registered (recommendation R36). This supersedes
 amendment 13's order. Three one-change arms from G, each aimed at a measured failure cause of G's 129-task run:
 - V = submission_v81_verify (amendment 14): test the changed code before submit_patch.
@@ -403,7 +403,7 @@ arm is B alone. Confirmation, as that rule requires, on the 72 scorable tasks (b
 B vs G, where G is its 129-task run restricted to the same 72 tasks (27 resolved), declared as a non-concurrent
 comparison; primary exact McNemar, prediction B resolves more; a null is reported as not detected. Quota: about 5 GPU
 hours remain before 2026-11-21; B on 72 tasks is estimated at about 3.5 hours. No submission until this result is in
-and Pupa gives the go.
+and the author gives the go.
 
 ## Amendment 19 (recorded 2026-11-14 15:01 MT, before any result of this run)
 
@@ -430,7 +430,7 @@ Gate (3-task smoke run first): the first call is the ranker and prints repositor
 Test: R-E4B vs G-E4B on E4B's 46 scorable tasks of its 56-task set (G-E4B from its 56-task run, declared non-concurrent).
 Primary: resolved, exact McNemar, prediction R-E4B resolves more. Secondary: tasks whose failure is "never found the
 right file" (prediction fewer) and total tokens per task (paired Wilcoxon, prediction fewer). A null is reported as not
-detected. Leaderboard use only if R-E4B resolves more than G-E4B, and only on Pupa's go.
+detected. Leaderboard use only if R-E4B resolves more than G-E4B, and only on the author's decision.
 
 ### Amendment 20, smoke-run correction (recorded 2026-11-14 15:52 MT, before any outcome)
 
@@ -441,7 +441,7 @@ cannot fill. The gate and test are unchanged; the smoke run is repeated.
 
 ### Amendment 18, run stopped (recorded 2026-11-14 16:19 MT)
 
-On Pupa's decision, B's 72-task confirmation run was stopped at 16:18 MT, unanalysed, so the remaining GPU quota could
+On the author's decision, B's 72-task confirmation run was stopped at 16:18 MT, unanalysed, so the remaining GPU quota could
 complete R-E4B (amendment 20). Kaggle returns outputs only after a run ends, so no partial results were kept. B is
 rerun in full after the 2026-11-21 quota reset, as registered.
 
@@ -512,7 +512,7 @@ File: benchmark/gemma_agent/selftest_results/selftest72_v81_budget.csv.
 
 ## Amendment 23 (recorded 2026-11-15 01:22 MT, before the leaderboard result)
 
-On Pupa's go, arm B (submission_v81_budget, sha256 prefix e5defcd7def3510b, byte-identical to the files self-tested
+On the author's go, arm B (submission_v81_budget, sha256 prefix e5defcd7def3510b, byte-identical to the files self-tested
 on 72 scorable tasks) takes the 2026-11-15 UTC leaderboard slot. Basis: B 30 vs G 27 of 72 (p = 0.51), the strongest
 31B arm measured; runtime on the scorer estimated at about 2.2 hours. Comparison on the hidden set: G 0.15, L 0.17.
 A single score is within reported noise of about two tasks of 58; no difference will be inferred from one replicate.
@@ -567,7 +567,7 @@ the Holm families were chosen after the results (research/RESULTS_LEDGER.md, Hol
 4. Scorer runtime. Submission budgets stay within the largest that finished on the scorer (8 minutes, 28 tool calls,
    80 turns per task), enforced by benchmark/gemma_agent/validate_submission.py.
 5. Scope. The thesis tests are retrieval tests; agent tests are reported as task-completion evidence. A fix-writing
-   LoRA for the small model is prize engineering, outside the thesis, registered separately only after Pupa decides
+   LoRA for the small model is prize engineering, outside the thesis, registered separately only after the author decides
    on the training data's terms (SWE-smith trajectories, generated with third-party models; audit in
    benchmark/gemma_agent/lora/swesmith_audit_result.txt).
 Next thesis work, in order: the equal-text chunk-length analysis and the remaining SWE-bench Lite shards (CPU), then the
@@ -582,7 +582,7 @@ those self-tested in cck-all129-noskill (26 of 72 scorable tasks). Budget 8 minu
 the largest that finished on the scorer (amendment 24, rule 4); the validator passes. Zip sha256 prefix ccebd7de700cfb6c,
 one root agent.yaml, one model line. Pre-submission smoke test (4 scorable tasks N solved before, notebook
 agent-31b-arm-n-zip-smoke-4tasks-pinned-env, run on a teammate's GPU quota): pass = every task makes tool calls and a
-non-empty patch, no errors. Submitted only if the smoke test passes and Pupa says go. Purpose: the first hidden-set score
+non-empty patch, no errors. Submitted only if the smoke test passes and the author says go. Purpose: the first hidden-set score
 of N, a replicate against G 0.15 and L 0.17 (L was effectively N plus one uninformative skill call). One score is within
 reported noise (about 2 tasks of 58; other teams report identical bundles ranging 0.12 to 0.17), so no difference
 will be inferred from it.
@@ -591,7 +591,7 @@ will be inferred from it.
 
 Edit-deadline arm ED = submission_v81_editby15: arm N plus one prompt line in its implementation step, "make your best
 source edit with edit_file by your 15th tool call, even if you are not yet certain; then test and refine it" (wording
-from Pupa), and the agent name. Same budget as N (8 minutes, 28 calls, 80 turns), so the scorer runtime gate holds.
+from the author), and the agent name. Same budget as N (8 minutes, 28 calls, 80 turns), so the scorer runtime gate holds.
 Motivation (measured): the harness already grades unsubmitted edits on disk, so N's 9 and G's 10 no-patch runs on the 72
 scorable tasks never edited source; forum topic 749198 reports no-edit tasks falling from 25 to 7 under an
 edit-by-call-12 prompt, with solved tasks 26 to 30 in a comparison confounded by nine differences.
@@ -607,10 +607,10 @@ does (amendment 12). That is a slot decision, not a claim that ED is better.
 
 Smoke test passed on a teammate's GPU run of agent-31b-arm-n-zip-smoke-4tasks-pinned-env: 4 of 4 tasks made tool calls
 (11 to 20 steps), produced non-empty source-only patches, and passed their tests (9, 2, 8 and 39 tests). Arm N submitted
-on Pupa's go: ref 58483761, 2026-11-17 22:36 UTC, zip sha256 prefix ccebd7de700cfb6c. The first attempt was refused
+on the author's decision: ref 58483761, 2026-11-17 22:36 UTC, zip sha256 prefix ccebd7de700cfb6c. The first attempt was refused
 because the file must be named submission.zip; the same bytes were resubmitted under that name. Score pending.
 
-## Amendment 27 (recorded 2026-11-17 17:37 MT, before any E4B leaderboard submission; used only on Pupa's go)
+## Amendment 27 (recorded 2026-11-17 17:37 MT, before any E4B leaderboard submission; used only on the author's decision)
 
 Proposed use of the 2026-11-18 UTC slot: the first small-model entry, replacing that day's G slot of amendment 12 (c).
 Reason: no E2B or E4B submission exists, the small-model prize ranks only those, and a second G score would add one
@@ -629,7 +629,7 @@ entries (0.01 to 0.10).
 Arm N (ref 58483761) scored 0.17 public, after about 21.5 hours in the scoring queue; arm L, effectively N plus one
 uninformative skill call, also scored 0.17, and arm G 0.15. One replicate each, within the reported noise of two to
 three tasks of 58, so no difference is inferred. The 18 Nov UTC slot went to arm G by the registered schedule
-(amendment 12) on Pupa's instruction to submit a prepared entry: zip sha256 prefix ff1c2bd926a23752, files
+(amendment 12) on the author's instruction to submit a prepared entry: zip sha256 prefix ff1c2bd926a23752, files
 byte-identical to its 129-task self-test, submitted automatically once N finished scoring (ref 58524103). Amendment 27
 (first E4B entry) stays a proposal until a GPU smoke test is possible after the 21 Nov quota reset.
 
@@ -655,9 +655,9 @@ Entry rule for the small-model pick: the cell with the most resolved tasks; ties
 Validator fix made for this amendment: validate_submission.py allowed thinking_budget 1..32768, stricter than the
 organizers' 0..32768; now 0..32768.
 
-## Amendment 29 (recorded 2026-11-19 11:20 MT, before submission): 19 Nov slot goes to SK31, on Pupa's instruction
+## Amendment 29 (recorded 2026-11-19 11:20 MT, before submission): 19 Nov slot goes to SK31, on the author's instruction
 
-Pupa asked to use the 19 Nov UTC slot for an attempt to raise the score. The registered schedule (amendment 12 (c))
+the author asked to use the 19 Nov UTC slot for an attempt to raise the score. The registered schedule (amendment 12 (c))
 gave the slot to N; a second N score would only repeat 0.17. Chosen arm: SK31 (a private submission folder,
 registered in a separate private registration), which combines the two untested changes aimed at
 the 31B agent's measured failures: the unpublished search as a submission skill (input details withheld) and the two editing rules (name the exact lines before the first edit; change approach after a
@@ -713,18 +713,18 @@ spread seen between repeats of one arm (two tasks). One draw, no GPU run behind 
 cause is not known: the skill call, the two editing rules (which add generation in a time-bound agent: 24 of 45 local
 failures already hit the 8-minute limit), or chance. The registered four-arm notebook separates K31, LC31 and SK31
 against N on 72 tasks. Until it runs, no unpublished-search or editing-rule arm is used for a submission.
-On Pupa's instruction (2026-11-20 11:50 MT) the editing rules are removed from the skill arm before any GPU run; the
+On the author's instruction (2026-11-20 11:50 MT) the editing rules are removed from the skill arm before any GPU run; the
 four-arm notebook now runs N, K31, LC31 and SK31 (skill only). The two editing rules are tested only by LC31.
 
 ## Amendment 31 (recorded 2026-11-20 16:07 MT, before submission): 20 Nov slot to N, best measured arm
 
-Pupa asked for the entry with the best score the data supports. Measured hidden scores: N 0.17 (one draw), L 0.17
+the author asked for the entry with the best score the data supports. Measured hidden scores: N 0.17 (one draw), L 0.17
 (N plus an uninformative skill call), G 0.15 and 0.17 (mean 0.16), SK31 0.10, B no score (runtime). Locally on the 72
 scorable tasks: G 27, N 26, B 30 (B cannot be used: it exceeded the 12-hour scorer runtime). No arm differs
 detectably; N has the highest measured hidden mean and has had only one draw against G's two, so N goes in. Files
 byte-identical (SHA-256) to the N that scored 0.17 and ran 129 tasks; validator and runtime gate pass.
 
-### Amendment 30, second addendum (recorded 2026-11-20 16:20 MT, before any run, on Pupa's go): fourth arm N-think1024
+### Amendment 30, second addendum (recorded 2026-11-20 16:20 MT, before any run, on the author's decision): fourth arm N-think1024
 
 Arm N-think1024 (submission_31b_n_think1024) = arm N with thinking_budget 1024 (include_thoughts true). Why: budget 0
 may lower fix quality; 1024 caps the longest thinking turn near 80 seconds at the measured 12 to 13 tokens per second
@@ -760,7 +760,7 @@ constraint to relieve; reasoning is what produces the fixes. N stays the 31B ent
 it by the registered rule. For the E4B 2x2, the 31B result is a reason to expect less from thinking off than the
 outside report suggests, though E4B may differ.
 
-## Amendment 32 (recorded 2026-11-22 20:40 UTC, before any run of these arms, on Pupa's instruction): thinking budget 8192, and edit_file argument order, vs N
+## Amendment 32 (recorded 2026-11-22 20:40 UTC, before any run of these arms, on the author's instruction): thinking budget 8192, and edit_file argument order, vs N
 
 Notebook agent-31b-think8192-edit-order-vs-n-72tasks, Gemma 4 31B, the 72 scorable tasks, three arms in one session,
 same budget as N (8 minutes, 28 calls, 80 turns). N = submission_v81_noskill unchanged (thinking budget 4096 tokens,
@@ -770,7 +770,7 @@ N-editorder = N plus one prompt line: "When you call edit_file, write its argume
 old_string, then new_string."
 
 Why. Amendment 30 (same tasks, one session): thinking budget 0, 1024 and 4096 tokens resolved 17, 25 and 28 of 72.
-Pupa asked for the next point, 8192, on 72 tasks (amendment 8 tested 8192 only on E4B, 16 tasks: 1 vs 1). Exploratory
+the author asked for the next point, 8192, on 72 tasks (amendment 8 tested 8192 only on E4B, 16 tasks: 1 vs 1). Exploratory
 trace analysis of amendment 30, not registered: in N, 43 of 168 edit_file calls lacked old_string; 166 of 168 calls
 were written new_string first, including all 43 broken ones, in 4 tasks (3 unresolved). The same signature (new_string
 ending in a backtick and the text ",old_string:") was reported earlier by other teams: Kaggle forum topics 756051 and
@@ -796,7 +796,7 @@ did not). Otherwise N stays. Correction before any run (20:55 UTC): a dry run of
 output gave N a mean of 6.62 minutes, above the 6.2 first written here, so the fixed 6.2 would have excluded N itself;
 the threshold is N's same-session mean instead. Analysis script: benchmark/harness_audit/analyze_amendment32.py, written before the outputs are read.
 
-## Amendment 33 (recorded 2026-11-22 20:25 UTC, submission record, on Pupa's go): 22 Nov slot to N, third draw
+## Amendment 33 (recorded 2026-11-22 20:25 UTC, submission record, on the author's decision): 22 Nov slot to N, third draw
 
 Submission 58740563, arm N, zip SHA-256 c9f069b70a83c1a0 (byte-identical to the N entries 58483761 and 58638819, both
 0.17, and to the amendment 30 N arm, 28 of 72 locally). Reason: no other arm has more resolved tasks in a same-session
@@ -858,10 +858,10 @@ repo_heads recorded in those files. Smoke test first (3 questions per repository
 repository. Outputs: benchmark/DENSE_QUANT_EQUALMEM_requests-click-black_N240.json and
 benchmark/DENSE_QUANT_EQUALMEM_flask-httpx-rich_N240.json, with per-question hits for every arm.
 
-## Amendment 35 (recorded 2026-11-22 23:19 UTC, commit dated 2026-11-22 23:19:45 UTC; the first commit said 23:25, written before the commit; before any training, adapter or scoring result, on Pupa's instruction): edit-writing LoRA on 31B vs N
+## Amendment 35 (recorded 2026-11-22 23:19 UTC, commit dated 2026-11-22 23:19:45 UTC; the first commit said 23:25, written before the commit; before any training, adapter or scoring result, on the author's instruction): edit-writing LoRA on 31B vs N
 
-Agent family (amendment 24, rule 1). Prize engineering, not a thesis test (amendment 24, rule 5); Pupa asked for it.
-No GPU session runs until amendment 32 has finished and Pupa approves the GPU plan; no leaderboard use without her go.
+Agent family (amendment 24, rule 1). Prize engineering, not a thesis test (amendment 24, rule 5); the author asked for it.
+No GPU session runs until amendment 32 has finished and the author approves the GPU plan; no leaderboard use without her go.
 Pipeline: benchmark/lora_edit_writing/ (README there), configs committed with this amendment.
 
 Why. Amendment 30, arm N, 72 scorable tasks: of 44 failures, 8 failed at search, 1 at reading and 35 at the edit (18
@@ -922,7 +922,7 @@ broken calls in NL. A null on either is reported as not detected.
 
 Entry rule for the leaderboard. NL replaces N only if it resolves more tasks than N in this session and its mean
 minutes per task is at or below N's same-session mean (as in amendment 32). Otherwise N stays. Submission only on
-Pupa's go.
+the author's go.
 
 ### Amendment 34 outcome (recorded 2026-11-22 after the run; analysis script unchanged)
 
@@ -943,7 +943,7 @@ beats fp32_cap1000 (set 1 0.804 vs 0.454, 87 vs 3; set 2 0.821 vs 0.575, 64 vs 5
 every comparison (RESULTS.txt). Scope: docstring questions, one embedder, six repositories; retrieval metrics, not
 task success.
 
-## Amendment 36 (recorded 2026-11-23; ADOPTED by Pupa 2026-11-23): two-stage task sets to cut GPU per arm
+## Amendment 36 (recorded 2026-11-23; ADOPTED by the author 2026-11-23): two-stage task sets to cut GPU per arm
 
 Why compute is large today (sources in brackets). The 31B agent decodes at about 23 tokens per second on long turns
 [benchmark/harness_audit/TIME_BUDGET_31b.txt: 23.2 and 23.5], and N writes a median 6,621 completion tokens per task
@@ -964,7 +964,7 @@ Back-test (selection rule applied with every run from the compared arms' session
 - Cost of the subset: wins on tasks no other session solved are lost. B's only-B wins fall from 6 to 3, think1024's
   from 4 to 3, editorder's from 7 to 6. A change that helps hard tasks is the change we are looking for, so a subset
   can hide exactly that.
-Proposed rule (adopt only on Pupa's go):
+Proposed rule (adopt only on the author's decision):
 1. Screening stage: new arms run with same-session N on a frozen subset, the 72 tasks minus the 33 never-solved in
    the 11 runs above (39 tasks; list in COMPUTE_EFFICIENCY_RESULTS.txt). Expected saving: about half of each arm's
    agent hours, roughly 3.5 to 4 of 7.2 to 8.1 per arm (estimate from the measured shares; wall time also depends on
@@ -990,7 +990,7 @@ Session: notebook agent-31b-think8192-edit-order-vs-n-72tasks, 19:32 to 01:12 UT
   Mean minutes per task: N 5.98, think8192 5.70, editorder 6.05.
 - Entry rule: neither arm resolves more than N, so N stays.
 
-Amendment 36 adoption note (2026-11-23): adopted on Pupa's instruction. The frozen screening set is
+Amendment 36 adoption note (2026-11-23): adopted on the author's instruction. The frozen screening set is
 benchmark/harness_audit/screening_tasks_39.txt, written by compute_efficiency_analysis.py from the 11 31B runs listed in
 COMPUTE_EFFICIENCY_RESULTS.txt (all recorded before any screen; the amendment 32 input is the committed copy
 amendment32_diag_summary.csv). It holds the 72 scorable tasks minus the 33 never solved in those runs.
@@ -1029,7 +1029,7 @@ gain this large is unlikely; the mechanism tests (2) and (3) carry the screen.
 Screening rule (amendment 36): an arm is dropped only if it is worse than N on the screen (only-N wins exceed only-arm
 wins on resolved). A kept arm runs on all 72 tasks with same-session N after the 28 Nov quota reset before it can become
 an entry; the entry rule of amendment 32 applies at that confirmation.
-Notebook: agent-31b-check-every-edit-lean-output-vs-n-39tasks (CPU self-test first; GPU only on Pupa's go).
+Notebook: agent-31b-check-every-edit-lean-output-vs-n-39tasks (CPU self-test first; GPU only on the author's decision).
 GPU estimate (estimate, from amendment32_diag_summary.csv): N's agent time on the 39 tasks was 3.30 hours of 7.18 for all
 72; three arms on 39 tasks sum about 10 agent hours, about 2.7 hours of wall time at amendment 32's ratio (21.3 agent hours
 in 5.7 wall hours), plus model loading.
@@ -1049,7 +1049,7 @@ Gemma 4 31B, official harness, 8-minute limit, 39 screening tasks, one same-sess
 
 ## Amendment 38 (recorded 2026-11-23, before any data build, training or scoring of this adapter): check-every-edit LoRA on 31B
 
-Deviation, stated plainly: the behavior to train is chosen BEFORE amendment 37's screening result, on Pupa's instruction
+Deviation, stated plainly: the behavior to train is chosen BEFORE amendment 37's screening result, on the author's instruction
 to finish all five steps today ("do all steps 5 today, I have enough GPU"). If amendment 37 drops V2, this adapter is
 still scored as registered here and the result is reported as a test of a behavior the prompt screen did not support.
 Behavior: after an edit_file call, the next action is a verification run_command: a compile or import check
@@ -1083,7 +1083,7 @@ with task-level counts; agent steps with reasoning text (thinking kept).
 Detectable effects at n = 72 for (1): 6 vs 0, 8 vs 1 or 10 vs 2 at 0.05; as the first test of a Holm pair (0.025), 7 vs 0,
 9 vs 1 or 11 vs 2. Prediction for (1): not detectable (a 1 to 4 task effect is the realistic range); (2) carries the test.
 Entry rule: as amendment 32 (more resolved than N and mean minutes per task no higher than N's same-session mean).
-Amendment 37 launch (2026-11-23): GPU run approved by Pupa ("do all steps 5 today, I have enough GPU"). CPU self-test PASS
+Amendment 37 launch (2026-11-23): GPU run approved by the author ("do all steps 5 today, I have enough GPU"). CPU self-test PASS
 (3 arms compile; 39 of 39 tasks found; budget 8 minutes, 28 calls, 80 turns). GPU session (L4 x4, private, pinned image)
 pushed at 2026-11-23 01:58:40 UTC as version 2 of agent-31b-check-edits-lean-output-vs-n-39tasks; status RUNNING. Watcher
 /tmp/launch_a37.sh collects the outputs and writes AMENDMENT37_RESULTS.txt with analyze_amendment37.py.
@@ -1099,7 +1099,7 @@ corrected smoke build kept 23 examples from 6,000 source rows, so the full set i
 (estimate). Rule fixed now: if the full training split has fewer than 600 examples, train 3 epochs, otherwise 1; the time
 cap (max_train_seconds 19,800) and all other settings are unchanged. The 10-step timing probe runs first on the full data.
 Amendment 38 data correction 2 (recorded 2026-11-23, after the full build of 252 train and 7 held-out examples and before
-any training; on Pupa's request to improve the data): (a) pairing: the verification may come within the next 2 tool calls
+any training; on the author's request to improve the data): (a) pairing: the verification may come within the next 2 tool calls
 after the edit (one read in between, a file view or a read-only shell command), and the rendered example shows the edit
 followed directly by the verification; (b) verification forms add a multi-line `python -c` snippet that imports from the
 repository (no file the teacher created) and tox or nox runs naming a test; the earlier exclusion of the teacher's own
@@ -1109,7 +1109,7 @@ window (rendered with the harness's run_command observation and the reordered ed
 repository, at least 10 percent of examples and at least 30, the held-out fraction raised in steps of 0.02 from 0.10 until
 both hold (cap 0.30), the fraction used recorded in the data card; (e) per-repository cap stays 5, and the data card
 reports how many examples it drops. Behavior, arms, primary tests, epochs rule and all overlap exclusions are unchanged.
-Amendment 38 correction 3 (recorded 2026-11-23, before any training; on Pupa's instruction to make one data set for both
+Amendment 38 correction 3 (recorded 2026-11-23, before any training; on the author's instruction to make one data set for both
 behaviors): the adapter now targets write-less plus check-every-edit (arms LO and V2 of amendment 37 together). Write-less
 is taught by selection and labels, never by editing the teacher's words: (a) labels start at the end of the reasoning
 block, so every trained turn goes from thought straight to the call with no visible text (teacher text stays rendered as
@@ -1129,7 +1129,7 @@ examples (104 converted, 65 kept). Rule now: the per-repository cap (5 in the fu
 (check examples: check after edit and fix after a failing check; windowed reads), and windowed reads are limited to as many
 as the check examples (1:1, chosen by a seeded hash). Check-every-edit stays the main behavior.
 
-## Amendment 39 (recorded 2026-11-23 23:21 UTC, before any result of the 72-task confirmation; on Pupa's instruction): the confirmation decision rests on the 33 tasks outside the screen
+## Amendment 39 (recorded 2026-11-23 23:21 UTC, before any result of the 72-task confirmation; on the author's instruction): the confirmation decision rests on the 33 tasks outside the screen
 
 Checked before writing: no GPU output of notebook agent-31b-check-every-edit-write-less-vs-n-72tasks exists (only its CPU
 self-test, SELFTEST PASS; no result folder), and this plan records no result of it.
@@ -1167,3 +1167,42 @@ Why. Amendment 39 requires the 72-task session plus a replicate session before a
 1. Entry rule for check every edit. If the 72-task session's primary (amendment 39 correction 1) has p < 0.05 in the predicted direction and its result is available by 28 Nov 12:00 UTC, run one replicate session (both arms, same 72 tasks); submit if the replicate's resolved count for check every edit is at least N's. If the primary result arrives later than 28 Nov 12:00 UTC, submit from the single session when p < 0.05, and record the entry as single-session evidence. If p >= 0.05, no entry from this arm.
 2. LoRA (amendment 38) is research only, not a submission path before 2 Dec: the data hold 9 fix-after-a-failed-check examples, and confirming an adapter needs its own 72-task sessions, whose detectable difference (13 tasks) exceeds the gap to the top score (about 5 tasks on this proxy). Training and held-out evaluation continue as registered.
 3. No new arm, benchmark task or model is registered before 2 Dec. Remaining work: the 72-task decision above, the writeup correction, and publishing the evidence.
+
+## Amendment 33 outcome (recorded 2026-11-24, leaderboard record)
+
+Submission 58740563 (arm N, third draw, files byte-identical to 58483761 and 58638819) scored 0.13 public. Arm N on the
+hidden set, three draws of identical files: 0.17, 0.17, 0.13 (mean 0.157, range 0.04). Other arms: G 0.15 and 0.17,
+L 0.17, SK31 0.10, one draw each except G. The spread of identical files (0.04) is as large as every gap between our
+arms, so no arm differs detectably on the leaderboard; SK31's 0.10 is 0.03 below N's lowest draw. Hidden-set size: the
+observed scores 0.17, 0.15, 0.13 and 0.10 cannot all be whole-task fractions of 58 (7/58 = 0.12, 8/58 = 0.14); sizes
+that fit all four include 48, 52, 60 and 72, so the 58 used in this plan is unverified, and score gaps are stated here
+in score units, not tasks. Consequence: a single leaderboard draw cannot confirm or reject an arm; entries follow
+amendment 40 only, and no further replicate of N is entered.
+
+## Amendment 41 (recorded 2026-11-30, before any run or submission of the arms below): last leaderboard slots as unconfirmed draws
+
+Why. Amendment 40 allows no entry from check every edit, because its 72-task session produced no result before the deadline (the notebook ran only its CPU self-test). Two leaderboard slots remain (30 Nov and 1 Dec UTC), and an unused slot carries no information. Arm G used all 28 tool calls in 42 of its 99 failures (amendment 18); arm B (50 calls, 15 minutes) exceeded the 12-hour runtime limit, so the time limit stays at 8 minutes. Arm ED (amendment 26, edit by the 15th call) was registered on 17 Nov and never run.
+1. Arms, each a single leaderboard draw. S = submission_check_edits_edit_by_15_fast_exit_40_tool_calls: arm N with the check-every-edit lines of amendment 37, the ED line of amendment 26, the reply "Done" after submit_patch in place of a summary, and max_tool_calls 40 (8 minutes, 80 turns, thinking budget 4096 unchanged). N40 = submission_n_plus_40_tool_calls: arm N with max_tool_calls 40 only.
+2. Order: S on 30 Nov, N40 on 1 Dec. Each enters only after a CPU check of its exact zip on the competition image passes (SHA-256 match, compile, model files, eval config).
+3. Interpretation. Identical files of arm N have scored 0.17, 0.17 and 0.13 (amendment 33), so a single draw cannot confirm or reject an arm. These entries are reported as unconfirmed draws, never as tested improvements.
+4. Final selections: the two highest public scores among all our entries, recorded here before selection.
+Amendment 41 CPU check (2026-11-30, private notebook agent-31b-edit-by-15-40-calls-zips-cpu-check v1, CPU only, no GPU, no submission): PASS for both zips. S sha256 7daa14c35abacce1..., N40 sha256 dbf57966d0908956...; both compile with the competition harness, model files found, budget read as 40 calls, 8 minutes, 80 turns. Measured from amendment 37 (check every edit, 39 tasks): 10 of 39 runs ended at the 8-minute limit and 7 reached 28 calls; only 5 reached 28 calls without the time limit, 3 of them resolved, so at most 2 of 39 runs could gain from more calls. The time limit, not the call limit, binds most often.
+Amendment 41 entry: S submitted 2026-11-30 20:05:26 UTC on the author's decision, ref 59173336 (zip sha256 7daa14c35abacce1...)
+Amendment 41 entry 2: on the author's decision (2026-12-01 ~14:40 UTC), submits N40 (sha256 dbf57966d0908956...) once S (59173336) leaves PENDING, cutoff 2026-12-02 23:00 UTC
+
+## Amendment 42 (recorded 2026-12-01, before any run of these arms; replaces the N40 entry of amendment 41)
+
+Why. A public notebook bundle (bliverrigpdoge/lb-0-22-3-tweaks-40-tool-calls-no-training, bundle digest a6c6460094d8) scored 0.22 in one leaderboard draw; its rules include 40 tool calls, an edit by the 12th call, the reply Done, and the task statement repeated at the end of the system prompt. N40 (amendment 41) is not entered; its watcher was stopped before any submission.
+1. One GPU session, Gemma 4 31B, the same 72 locally scorable tasks as amendment 39, arms run one after another: P = the public bundle byte for byte; P+ = P plus the five check-every-edit lines of amendment 37 in its implementation step, with its budget line "one compile check or one targeted test" replaced by "the checks in step 2"; S = the submitted arm of amendment 41 (ref 59173336), unchanged.
+2. Entry rule for the last leaderboard submission: the arm with the most resolved tasks of 72; ties go to P+, then P, then S. If S wins it is entered again as a second draw. Any entry is a single draw, reported as unconfirmed; the public bundle is credited to its author in the description.
+3. Reported, not used for the decision: exact McNemar for P+ vs P and P vs S, no-patch runs, runs ending at the time and call limits.
+Amendment 42 run: CPU self-test PASS (v1, 72 of 72 tasks, three arms compile); GPU session pushed 2026-12-01 14:39 UTC (v2, NvidiaL4). No entry without the author's decision.
+Amendment 42 outcome (recorded 2026-12-01 21:25 UTC, notebook agent-31b-public-022-vs-plus-checks-vs-s-72tasks v2, one session, Gemma 4 31B, 72 scorable tasks, 40 calls, 8 minutes): P+ resolved 27 of 72, S 26 of 72, P (public bundle) 23 of 72; no harness errors. P+ vs P: 7 vs 3, exact McNemar p = 0.344; P vs S: 3 vs 6, p = 0.508; P+ vs S: 6 vs 5, p = 1.0. No difference is detected. Runs at the 8-minute limit (at least 470 s): P 37, S 33, P+ 31 of 72. No-patch runs: P 13, S 18, P+ 18. By rule 2, P+ gets the last entry (zip sha256 a0b77154143e9a65...), on the author's decision, after S (59173336) leaves PENDING.
+Amendment 42 entry: on the author's decision (2026-12-01 ~21:30 UTC), submits P+ (sha256 a0b77154143e9a65...) once S (59173336) leaves PENDING; cutoff 2026-12-02 23:00 UTC
+Amendment 42 outcome, correction 1 (2026-12-01, review): every arm resolved 0 of the 33 tasks outside the frozen screening set (benchmark/harness_audit/screening_tasks_39.txt), so all resolved counts come from the 39 screening tasks: P 23, S 26, P+ 27 of 39. The check-every-edit lines were selected on those same 39 tasks (amendment 37: 31 of 39 at 28 calls), so P+ vs P is not an independent test. Check every edit at 40 calls (S) resolved 26 of 39 in this session against 31 of 39 in the screen, the drop expected from selection. Median run time was 434 to 483 s against a 480 s limit.
+
+### Amendment 26 outcome (recorded 2026-12-01): not run
+Arm ED (edit by the 15th tool call vs N, 72 scorable tasks) passed its CPU self-test (notebook agent-31b-edit-by-15-vs-n-72tasks-pinned-env); no GPU result was received from the teammate session, so the registered test has no outcome. The ED line was later used inside arm S (amendment 41), which does not test it alone.
+
+### Post hoc analysis, not registered (2026-12-01): where the 8 minutes go
+Traces of amendment 42 (three arms, 72 tasks each, about 1,740 agent steps per arm): model time is 97 percent of agent time and tool execution 3 percent. Median time between agent steps is 4.8 to 4.9 s, but steps longer than 20 s (16 to 18 percent of steps) take 64 to 66 percent of agent time, and steps longer than 60 s (4 percent) take 31 to 33 percent. Prompt-token caching reported 0 cached tokens of about 16.4 million per arm. Hypotheses for after the deadline, untested: long thinking steps and uncached prefill of about 9,000-token prompts, not tool calls, consume the time budget. Amendment 30 measured thinking budget 1024 tokens vs 4096 at 25 vs 28 of 72 (p = 0.55, not detected).
