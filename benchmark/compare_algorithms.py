@@ -113,7 +113,11 @@ def main():
     SEM=sem_available()
     sem={p:SemanticRetriever(chunks[p]) for p in corpus} if SEM else {}
     # always-on header proxy = current live steering always-on (rules+registry+portfolio+bootstrap)
-    header_tok=sum(ntok(read(os.path.expanduser(f"~/.kiro/steering/{f}")))
+    # AGENT_STEERING_DIR: the agent config directory's steering folder (always-on rule files)
+    steer_dir=os.environ.get("AGENT_STEERING_DIR")
+    if not steer_dir or not os.path.isdir(os.path.expanduser(steer_dir)):
+        sys.exit("set AGENT_STEERING_DIR to the folder holding the always-on rule files")
+    header_tok=sum(ntok(read(os.path.join(os.path.expanduser(steer_dir),f)))
                    for f in ("00-rules.md","bootstrap.md","context-registry.md","portfolio.md"))
 
     stable=[q for q in cfg["questions"] if q["category"]!="recent"]
